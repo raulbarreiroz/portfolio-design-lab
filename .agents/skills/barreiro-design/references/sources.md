@@ -1,0 +1,11 @@
+# Source register (previously identified; revalidation pending)
+- Anthropic frontend design: https://claude.com/resources/articles/improving-frontend-design-through-skills
+- Vercel: https://vercel.com/design/guidelines
+- Rauno: https://raunofreiberg.com/craft
+- Jakub: https://github.com/jakubkrehel/make-interfaces-feel-better
+- Butterick: https://practicaltypography.com/
+- web.dev: https://web.dev/learn/design/typography/
+- Detail: https://detail.design/resource
+- ShipThemes: https://shipthemes.com/blog/avoid-ai-slop-on-ai-built-websites
+- Provimedia: https://www.provimedia.de/en/blog/ai-web-design-skills
+- Refactoring UI secondary reference: https://www.uxcellence.com/library/refactoring-ui

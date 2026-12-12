@@ -1,0 +1,3 @@
+# Product context
+Audience: recruiters, engineering managers and technical collaborators. Goal: communicate Edison Barreiro's software, data, applied AI and quality engineering experience through evidence. English and Spanish. Public static portfolio, private project source code. KnowtrAI deployed with limitations; BOIP in development; EQAF planned. Verify statuses before publication. No fabricated metrics, screenshots or capabilities. Zero-budget hosting; no backend required for MVP. Design lab is not the final portfolio.
+ Token efficiency is a first-class engineering constraint; quality gates remain mandatory.
