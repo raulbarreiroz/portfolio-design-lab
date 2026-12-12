@@ -101,6 +101,132 @@
     gap:5px;
   }
 }
+
+/* BDS: Design 10 interaction system */
+
+html:has(#site[data-style="10"]) {
+  scroll-behavior:smooth;
+}
+
+#site[data-style="10"] {
+  --motion-fast:140ms;
+  --motion-normal:180ms;
+  --motion-ease:cubic-bezier(.2,.7,.3,1);
+}
+
+#site[data-style="10"][data-motion-ready] {
+  transition:
+    background-color var(--motion-normal),
+    color var(--motion-normal);
+}
+
+#site[data-style="10"] nav a {
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  text-decoration:none;
+}
+
+#site[data-style="10"] nav a::after {
+  content:'';
+  position:absolute;
+  bottom:5px;
+  left:0;
+  right:0;
+  height:2px;
+  background:var(--accent);
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform var(--motion-fast) var(--motion-ease);
+}
+
+#site[data-style="10"] nav a[aria-current="location"]::after {
+  transform:scaleX(1);
+}
+
+#site[data-style="10"] nav a[aria-current="location"] {
+  color:var(--accent);
+}
+
+#site[data-style="10"] section,
+#site[data-style="10"] footer,
+#site[data-style="10"] main {
+  scroll-margin-top:var(--navigation-offset,100px);
+}
+
+#site[data-style="10"] .project button {
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  min-height:44px;
+  text-decoration:none;
+  color:var(--accent);
+}
+
+#site[data-style="10"] .project button::after {
+  content:'+';
+  font-family:var(--meta-font);
+  font-size:18px;
+  line-height:1;
+  width:1em;
+  text-align:center;
+}
+
+#site[data-style="10"] .project button[aria-expanded="true"]::after {
+  content:'−';
+}
+
+#site[data-style="10"] .detail:not([hidden]) {
+  animation:bds-reveal var(--motion-normal) var(--motion-ease);
+}
+
+#site[data-style="10"] .detail[hidden] {
+  display:none!important;
+}
+
+@keyframes bds-reveal {
+  from {opacity:0;transform:translateY(-3px)}
+  to {opacity:1;transform:translateY(0)}
+}
+
+#site[data-style="10"] .visual-controls select {
+  min-height:44px;
+}
+
+#site[data-style="10"] a,
+#site[data-style="10"] button {
+  transition:color var(--motion-fast);
+}
+
+@media(hover:hover) and (pointer:fine) {
+  #site[data-style="10"] nav a:hover::after {
+    transform:scaleX(1);
+  }
+
+  #site[data-style="10"] .project button:hover,
+  #site[data-style="10"] .cta:hover {
+    text-decoration:underline;
+    text-underline-offset:5px;
+  }
+}
+
+#site[data-style="10"] button:active,
+#site[data-style="10"] a:active {
+  text-decoration:underline;
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html:has(#site[data-style="10"]) {
+    scroll-behavior:auto;
+  }
+
+  #site[data-style="10"] *,
+  #site[data-style="10"] *::after {
+    animation:none!important;
+    transition:none!important;
+  }
+}
 </style><div id="tools"><strong>Portfolio / Design lab</strong><select id="style" aria-label="Diseño"></select><select id="lang" aria-label="Language / Idioma">
 <option value="system">Auto</option>
 <option value="en">English</option>
@@ -282,7 +408,123 @@ let en = (language === 'system'
   ? browserLanguage() : language) === 'en';
 let fav=[];try{fav=JSON.parse(localStorage.getItem('portfolio-fav')||'[]')}catch{};const $=id=>document.getElementById(id);themes.forEach((t,i)=>$('style').add(new Option(`${String(i+1).padStart(2,'0')} — ${t[0]}`,i)));const tr=(a,b)=>en?a:b;
 function art(n){let shapes='';if(n===2||n===6){for(let j=0;j<7;j++)shapes+=`<path d="M0 ${130+j*12} Q70 ${20+j*12} 145 ${110+j*8} T320 ${45+j*15}" fill="none" stroke="currentColor" opacity="${.25+j*.09}"/>`}else if(n===3||n===5){for(let j=0;j<4;j++)shapes+=`<rect x="${65+j*24}" y="${28+j*20}" width="140" height="100" fill="none" stroke="currentColor"/>`}else if(n===9){for(let j=0;j<12;j++)shapes+=`<ellipse cx="160" cy="105" rx="${10+j*10}" ry="95" fill="none" stroke="currentColor" transform="rotate(${j*15} 160 105)"/>`}else if(n===8){shapes='<path d="M0 175 L45 110 80 145 130 55 185 130 230 70 320 175 Z" fill="currentColor" opacity=".35"/><path d="M0 185 Q100 150 180 185 T320 170" stroke="currentColor" fill="none"/>'}else{for(let j=0;j<9;j++)shapes+=`<path d="M${20+j*32} 190 L${55+j*21} ${25+(j%3)*35} L${100+j*18} 190" fill="none" stroke="currentColor" opacity=".5"/>`}return `<svg class="art" viewBox="0 0 320 210" aria-hidden="true">${shapes}</svg>`}
-function render(){let t=themes[idx],s=$('site');s.dataset.style=idx+1;s.style.cssText=`--paper:${t[1]};--ink:${t[2]};--accent:${t[3]};--line:${t[4]};--panel:${t[5]};--body:${t[6]};--heading:${t[7]}`;document.documentElement.lang=en?'en':'es';let projects=[['KnowtrAI',tr('Deployed · Under improvement','Desplegado · En mejora'),tr('Software architecture, deployment and operational reliability.','Arquitectura de software, despliegue y confiabilidad operativa.'),tr('A deployed project with known limitations. Public technical evidence will be added after review.','Proyecto desplegado con limitaciones conocidas. La evidencia pública se añadirá tras revisión.')],['BOIP',tr('In development','En desarrollo'),tr('Business opportunity intelligence through data engineering and applied AI.','Inteligencia de oportunidades empresariales mediante ingeniería de datos e IA aplicada.'),tr('Data foundation and governance work; RAG, agents and evaluation are planned capabilities.','Trabajo de base de datos y gobernanza; RAG, agentes y evaluación son capacidades previstas.')],['EQAF',tr('Planned','Planificado'),tr('Enterprise quality assurance and AI evaluation framework.','Framework de aseguramiento de calidad empresarial y evaluación de IA.'),tr('Proposed scope: automated API tests, security, performance and AI evaluation.','Alcance propuesto: pruebas automatizadas de API, seguridad, rendimiento y evaluación de IA.')]];s.innerHTML=`<header><a class="brand" href="#home">E. R. Barreiro${idx===1?'_':''}</a><nav><a href="#work">${tr('Work','Proyectos')}</a><a href="#experience">${tr('Experience','Experiencia')}</a><a href="#lab">Lab</a><a href="#contact">${tr('Contact','Contacto')}</a></nav>${visualControls()}</header><main id="home"><div class="hero"><div><div class="eyebrow">Guayaquil, Ecuador / ${tr('Software · Data · AI · Quality','Software · Datos · IA · Calidad')}</div><h1>${t[en?8:9]}</h1><p>${tr('I’m Edison Raúl Barreiro Zambrano. I work across software engineering, data and applied AI to solve business problems.','Soy Edison Raúl Barreiro Zambrano. Trabajo en ingeniería de software, datos e IA aplicada para resolver problemas empresariales.')}</p><a class="cta" href="#work">${tr('Explore selected work','Explorar proyectos')} ↗</a></div>${art(idx)}</div><section id="work"><h2>01 / ${tr('Selected work','Proyectos seleccionados')}</h2><div class="projects">${projects.map((p,i)=>`<article class="project">${art((idx+i+2)%10)}<div><div class="meta">${p[1]}</div><h3>${p[0]}</h3><p>${p[2]}</p></div><button aria-expanded="false" onclick="let d=this.nextElementSibling;d.hidden=!d.hidden;this.setAttribute('aria-expanded',!d.hidden)">${tr('Details','Detalles')} ↗</button><div class="detail" hidden><p>${p[3]}</p><p class="meta">${tr('Private source code · Public case study pending','Código privado · Caso de estudio público pendiente')}</p></div></article>`).join('')}</div></section><section id="experience"><h2>02 / ${tr('Professional practice','Trayectoria profesional')}</h2><div class="experience">${[['2026 — '+tr('Now','Actualidad'),'Attribyte',tr('Software & AI','Software e IA')],['2025 — '+tr('Now','Actualidad'),'OSDental',tr('Software engineering','Ingeniería de software')],['2024 — 2025','Lanec',tr('Enterprise systems','Sistemas empresariales')],['2023 — 2024','Banco Guayaquil',tr('Data & automation','Datos y automatización')]].map(j=>`<div class="job"><div class="meta">${j[0]}</div><h3>${j[1]}</h3><p>${j[2]}</p></div>`).join('')}</div></section><section id="lab"><h2>03 / ${tr('Field notes & experiments','Notas y experimentos')}</h2><div class="notes">${[tr('RAG evaluation','Evaluación RAG'),tr('SQL performance','Rendimiento SQL'),tr('Reliable AI agents','Agentes de IA confiables'),tr('Quality engineering','Ingeniería de calidad')].map(n=>`<div class="note">${n} <span class="meta"> / ${tr('Planned','Previsto')}</span></div>`).join('')}</div></section></main><footer id="contact"><strong>Edison R. Barreiro</strong><a href="https://github.com/raulbarreiroz" target="_blank" rel="noopener">GitHub ↗</a><span>${tr('Design prototype · Not published','Prototipo de diseño · No publicado')}</span></footer>`;bindVisualControls();$('favorite').textContent=(fav.includes(idx)?'★ ':'☆ ')+tr('Favorite','Favorito');
+
+const interactionState = {
+  expanded:new Set(),
+  observer:null,
+  frame:0
+};
+
+function captureInteractionState() {
+  if($('site').dataset.style !== '10') return;
+
+  interactionState.expanded = new Set(
+    [...$('site').querySelectorAll('.project button[aria-expanded="true"]')]
+      .map(button => button.getAttribute('aria-controls'))
+  );
+}
+
+function updateActiveSection() {
+  if(idx !== 9) return;
+
+  const site = $('site');
+  const offset = $('tools').getBoundingClientRect().height + 24;
+  site.style.setProperty('--navigation-offset',offset+'px');
+
+  const sections = ['work','experience','lab','contact'];
+  let active = null;
+
+  for(const id of sections) {
+    if($(id).getBoundingClientRect().top <= offset + 24) {
+      active = id;
+    }
+  }
+
+  if(window.scrollY > 0 &&
+     window.scrollY + window.innerHeight >=
+       document.documentElement.scrollHeight - 4) {
+    active = 'contact';
+  }
+
+  site.querySelectorAll('nav a').forEach(link => {
+    if(link.getAttribute('href') === '#'+active) {
+      link.setAttribute('aria-current','location');
+    } else {
+      link.removeAttribute('aria-current');
+    }
+  });
+}
+
+function scheduleActiveSection() {
+  if(idx !== 9 || interactionState.frame) return;
+
+  interactionState.frame = requestAnimationFrame(() => {
+    interactionState.frame = 0;
+    updateActiveSection();
+  });
+}
+
+window.addEventListener('scroll',scheduleActiveSection,{passive:true});
+window.addEventListener('resize',scheduleActiveSection);
+
+function bindMicrointeractions() {
+  if(interactionState.observer) {
+    interactionState.observer.disconnect();
+    interactionState.observer = null;
+  }
+
+  const site = $('site');
+  if(idx !== 9) {
+    site.removeAttribute('data-motion-ready');
+    return;
+  }
+
+  site.querySelectorAll('.project').forEach((project,i) => {
+    const button = project.querySelector('button');
+    const detail = project.querySelector('.detail');
+
+    const id = 'bds-project-detail-'+i;
+
+    detail.id = id;
+    button.id = 'bds-project-button-'+i;
+    button.type = 'button';
+    button.setAttribute('aria-controls',id);
+
+    function setExpanded(open) {
+      detail.hidden = !open;
+      button.setAttribute('aria-expanded',String(open));
+
+      button.textContent = open
+        ? tr('Close details','Cerrar detalles')
+        : tr('Explore project','Explorar proyecto');
+
+      if(open) interactionState.expanded.add(id);
+      else interactionState.expanded.delete(id);
+
+      scheduleActiveSection();
+    }
+
+    setExpanded(interactionState.expanded.has(id));
+
+    button.onclick = () => {
+      setExpanded(button.getAttribute('aria-expanded') !== 'true');
+    };
+  });
+
+  interactionState.observer = new ResizeObserver(scheduleActiveSection);
+  interactionState.observer.observe($('tools'));
+  interactionState.observer.observe(site);
+
+  scheduleActiveSection();
+
+  requestAnimationFrame(() => {
+    if(idx === 9) site.setAttribute('data-motion-ready','');
+  });
+}
+
+function render(){captureInteractionState();
+let t=themes[idx],s=$('site');s.removeAttribute('data-motion-ready');
+s.dataset.style=idx+1;s.style.cssText=`--paper:${t[1]};--ink:${t[2]};--accent:${t[3]};--line:${t[4]};--panel:${t[5]};--body:${t[6]};--heading:${t[7]}`;document.documentElement.lang=en?'en':'es';let projects=[['KnowtrAI',tr('Deployed · Under improvement','Desplegado · En mejora'),tr('Software architecture, deployment and operational reliability.','Arquitectura de software, despliegue y confiabilidad operativa.'),tr('A deployed project with known limitations. Public technical evidence will be added after review.','Proyecto desplegado con limitaciones conocidas. La evidencia pública se añadirá tras revisión.')],['BOIP',tr('In development','En desarrollo'),tr('Business opportunity intelligence through data engineering and applied AI.','Inteligencia de oportunidades empresariales mediante ingeniería de datos e IA aplicada.'),tr('Data foundation and governance work; RAG, agents and evaluation are planned capabilities.','Trabajo de base de datos y gobernanza; RAG, agentes y evaluación son capacidades previstas.')],['EQAF',tr('Planned','Planificado'),tr('Enterprise quality assurance and AI evaluation framework.','Framework de aseguramiento de calidad empresarial y evaluación de IA.'),tr('Proposed scope: automated API tests, security, performance and AI evaluation.','Alcance propuesto: pruebas automatizadas de API, seguridad, rendimiento y evaluación de IA.')]];s.innerHTML=`<header><a class="brand" href="#home">E. R. Barreiro${idx===1?'_':''}</a><nav><a href="#work">${tr('Work','Proyectos')}</a><a href="#experience">${tr('Experience','Experiencia')}</a><a href="#lab">Lab</a><a href="#contact">${tr('Contact','Contacto')}</a></nav>${visualControls()}</header><main id="home"><div class="hero"><div><div class="eyebrow">Guayaquil, Ecuador / ${tr('Software · Data · AI · Quality','Software · Datos · IA · Calidad')}</div><h1>${t[en?8:9]}</h1><p>${tr('I’m Edison Raúl Barreiro Zambrano. I work across software engineering, data and applied AI to solve business problems.','Soy Edison Raúl Barreiro Zambrano. Trabajo en ingeniería de software, datos e IA aplicada para resolver problemas empresariales.')}</p><a class="cta" href="#work">${tr('Explore selected work','Explorar proyectos')} ↗</a></div>${art(idx)}</div><section id="work"><h2>01 / ${tr('Selected work','Proyectos seleccionados')}</h2><div class="projects">${projects.map((p,i)=>`<article class="project">${art((idx+i+2)%10)}<div><div class="meta">${p[1]}</div><h3>${p[0]}</h3><p>${p[2]}</p></div><button aria-expanded="false" onclick="let d=this.nextElementSibling;d.hidden=!d.hidden;this.setAttribute('aria-expanded',!d.hidden)">${tr('Details','Detalles')} ↗</button><div class="detail" hidden><p>${p[3]}</p><p class="meta">${tr('Private source code · Public case study pending','Código privado · Caso de estudio público pendiente')}</p></div></article>`).join('')}</div></section><section id="experience"><h2>02 / ${tr('Professional practice','Trayectoria profesional')}</h2><div class="experience">${[['2026 — '+tr('Now','Actualidad'),'Attribyte',tr('Software & AI','Software e IA')],['2025 — '+tr('Now','Actualidad'),'OSDental',tr('Software engineering','Ingeniería de software')],['2024 — 2025','Lanec',tr('Enterprise systems','Sistemas empresariales')],['2023 — 2024','Banco Guayaquil',tr('Data & automation','Datos y automatización')]].map(j=>`<div class="job"><div class="meta">${j[0]}</div><h3>${j[1]}</h3><p>${j[2]}</p></div>`).join('')}</div></section><section id="lab"><h2>03 / ${tr('Field notes & experiments','Notas y experimentos')}</h2><div class="notes">${[tr('RAG evaluation','Evaluación RAG'),tr('SQL performance','Rendimiento SQL'),tr('Reliable AI agents','Agentes de IA confiables'),tr('Quality engineering','Ingeniería de calidad')].map(n=>`<div class="note">${n} <span class="meta"> / ${tr('Planned','Previsto')}</span></div>`).join('')}</div></section></main><footer id="contact"><strong>Edison R. Barreiro</strong><a href="https://github.com/raulbarreiroz" target="_blank" rel="noopener">GitHub ↗</a><span>${tr('Design prototype · Not published','Prototipo de diseño · No publicado')}</span></footer>`;bindVisualControls();bindMicrointeractions();$('favorite').textContent=(fav.includes(idx)?'★ ':'☆ ')+tr('Favorite','Favorito');
 $('saved').textContent=tr('Favorites: ','Favoritos: ')+fav.map(i=>i+1).join(', ');
 $('style').setAttribute('aria-label',tr('Design','Diseño'));
 document.querySelector('[data-size="100%"]').textContent=tr('Desktop','Escritorio');
@@ -292,6 +534,9 @@ $('style').value=String(idx);
 $('lang').onchange=e=>{
   language=e.target.value;
   try {localStorage.setItem('bds-language',language)} catch {}
+  const position = window.scrollY;
   en=(language==='system'?browserLanguage():language)==='en';
   render();
+  window.scrollTo({top:position,behavior:'instant'});
+  $('lang').focus({preventScroll:true});
 };document.querySelectorAll('[data-size]').forEach(b=>b.onclick=()=>{$('stage').style.width=b.dataset.size==='100%'?'calc(100% - 32px)':`min(${b.dataset.size}, calc(100% - 16px))`});$('favorite').onclick=()=>{fav=fav.includes(idx)?fav.filter(i=>i!==idx):[...fav,idx];try{localStorage.setItem('portfolio-fav',JSON.stringify(fav))}catch{}render()};render();</script></html>
