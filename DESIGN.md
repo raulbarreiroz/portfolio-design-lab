@@ -1,4 +1,4 @@
-# Design direction — v1.0.0
+# Design direction — v1.1.0
 Status: baseline approved for exploration; visual choices pending owner acceptance.
 Design 10 (Hybrid / Interactive) is the candidate. Keep its existing illustrations until individual replacement is approved. Preserve other nine designs.
 Candidate palette: Ink and petroleum. Light: background #F2F5F6, text #192D35, accent #236A7B, divider #CAD8DC. Dark: background #101D24, text #E4EDF0, accent #82BDCE, divider #344B55. Panel colors and focus tokens TBD; verify contrast before approval. Palette is not yet approved.

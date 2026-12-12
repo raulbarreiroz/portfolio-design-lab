@@ -23,7 +23,6 @@ Status: proposed for owner adoption. Scope: portfolio design lab and future port
 | BDS-018 | MUST preserve bilingual content, theme state and responsive usability | functional tests |
 | BDS-019 | MUST preserve other nine prototypes unless approved | regression check |
 | BDS-020 | MUST document material visual decisions and actual verification | decision log and evidence |
-
 | BDS-021 | MUST bound context to relevant files and reuse verified unchanged context | review read scope |
 | BDS-022 | MUST prefer deterministic tools and bounded output over redundant model analysis | review commands and logs |
 | BDS-023 | MUST preserve applicable quality gates despite token constraints | evidence review |
