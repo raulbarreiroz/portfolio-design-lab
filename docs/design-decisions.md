@@ -37,3 +37,40 @@ Status: experimental; owner approval pending.
 - Manual visual and accessibility review: pending.
 - Codex usage for implementation and validation: none.
 - Acceptance scope: experimental preview only.
+
+## Approved visual identity
+
+- Owner approved Petroleum and IBM Plex.
+- Default theme follows operating system.
+- Default language follows browser preferences.
+- Supported languages: English and Spanish.
+- Manual overrides persist locally.
+- Design 10 is the default prototype.
+- Experimental palette and font selectors removed.
+- Featured KnowtrAI, secondary BOIP and EQAF.
+- Editorial experience layout.
+- Original illustrations retained.
+- Browser acceptance and regression tests pending.
+
+### Composition automated acceptance
+
+Validated implementation: 0a858f835b66ba5a82f2ee8cdcd37e79d239a429
+
+- Browser configuration matrix: 40/40 PASS.
+- Browser locales: es-EC, es-ES, en-US, en-GB, fr-FR.
+- Viewports: 320, 390, 768, 1440 pixels.
+- Light and dark system preferences: PASS.
+- Manual preference persistence: PASS.
+- Dynamic system theme changes: PASS.
+- Automatic language restoration: PASS.
+- IBM Plex Sans and Mono loaded successfully.
+- Original prototypes 1–9 remain accessible.
+- JavaScript errors: 0.
+- Automated findings: 0.
+- Validator synchronization corrected without product changes.
+- No additional Codex execution required.
+
+Limitations:
+- Full visual regression and manual accessibility review pending.
+- External font dependency remains.
+- Human aesthetic acceptance pending.
