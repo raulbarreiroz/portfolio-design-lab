@@ -89,3 +89,18 @@ Limitations:
 - No additional production dependencies.
 - Existing illustrations, palettes and fonts preserved.
 - Automated and manual acceptance pending.
+
+### Microinteraction accessibility remediation
+
+- Previous functional regression: 40/40.
+- Previous microinteraction validation: 33/33.
+- Stable contrast diagnostic: 4/4.
+- Removed chromatic interpolation to avoid transient
+  foreground/background contrast degradation.
+- Theme colors now switch immediately.
+- Navigation indicator retains 140 ms motion.
+- Project disclosure retains 180 ms motion.
+- Reduced-motion behavior preserved.
+- Updated regression and microinteraction validators passed.
+- No new production dependencies.
+- Manual visual and accessibility acceptance pending.
