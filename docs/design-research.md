@@ -1,0 +1,2 @@
+# Research register
+The previous conversation identified ten resources; this package synthesizes proposed principles, not verbatim third-party skills. Individual links and current versions have not been independently revalidated during packaging. No external skill installed. The 100-portfolio benchmark remains pending. See skill references/sources.md for the register. Validate source availability and licenses before importing code or instructions.
