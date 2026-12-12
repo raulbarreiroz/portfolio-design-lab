@@ -37,3 +37,17 @@ Status: experimental; owner approval pending.
 - Manual visual and accessibility review: pending.
 - Codex usage for implementation and validation: none.
 - Acceptance scope: experimental preview only.
+
+## Approved visual identity
+
+- Owner approved Petroleum and IBM Plex.
+- Default theme follows operating system.
+- Default language follows browser preferences.
+- Supported languages: English and Spanish.
+- Manual overrides persist locally.
+- Design 10 is the default prototype.
+- Experimental palette and font selectors removed.
+- Featured KnowtrAI, secondary BOIP and EQAF.
+- Editorial experience layout.
+- Original illustrations retained.
+- Browser acceptance and regression tests pending.
