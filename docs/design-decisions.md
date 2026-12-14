@@ -74,3 +74,33 @@ Limitations:
 - Full visual regression and manual accessibility review pending.
 - External font dependency remains.
 - Human aesthetic acceptance pending.
+
+## Design 10 microinteractions
+
+- Active navigation section with aria-current.
+- Smooth anchor navigation with dynamic header offset.
+- Theme transition: 180 ms.
+- Link and control transitions: 140 ms.
+- Accessible project disclosure with aria-controls.
+- Expanded project state preserved across language changes.
+- Language selector focus and scroll position preserved.
+- Reduced-motion support.
+- Touch targets for navigation and disclosure controls.
+- No additional production dependencies.
+- Existing illustrations, palettes and fonts preserved.
+- Automated and manual acceptance pending.
+
+### Microinteraction accessibility remediation
+
+- Previous functional regression: 40/40.
+- Previous microinteraction validation: 33/33.
+- Stable contrast diagnostic: 4/4.
+- Removed chromatic interpolation to avoid transient
+  foreground/background contrast degradation.
+- Theme colors now switch immediately.
+- Navigation indicator retains 140 ms motion.
+- Project disclosure retains 180 ms motion.
+- Reduced-motion behavior preserved.
+- Updated regression and microinteraction validators passed.
+- No new production dependencies.
+- Manual visual and accessibility acceptance pending.
