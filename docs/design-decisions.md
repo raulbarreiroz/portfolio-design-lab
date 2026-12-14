@@ -154,3 +154,21 @@ Limitations:
 - BOIP acceptance matrix: 16/16 passed.
 - No new production dependencies.
 - Manual visual and accessibility acceptance pending.
+
+## Design 10 — EQAF quality framework
+
+- Replaced the generic EQAF illustration with semantic HTML.
+- Conceptual framework, explicitly classified as planned.
+- Requirements and acceptance criteria represented through BDD and ATDD.
+- Four proposed evaluation domains: functional, security,
+  performance and AI evaluation.
+- Evidence, traceability and quality gates represented as
+  proposed capabilities.
+- No claims of completed implementation, executed tests,
+  security certification or measured performance.
+- Hero, KnowtrAI, BOIP and designs 1–9 preserved.
+- Source reversibility check passed.
+- Composition and microinteraction regression validators passed.
+- EQAF acceptance matrix: 16/16 passed.
+- No new production dependencies.
+- Manual visual and accessibility acceptance pending.
