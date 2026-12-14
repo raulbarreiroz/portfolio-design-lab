@@ -1,0 +1,1305 @@
+{
+  "browser": "160.0.8195.19",
+  "configurations": [
+    {
+      "width": 320,
+      "lang": "en",
+      "mode": "light",
+      "before": {
+        "height": 5293,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 453
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 524
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 691
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 897
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 3992,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(242, 245, 246)",
+        "languageBackground": "rgb(242, 245, 246)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 308
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 468
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 536
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 542
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 24.579633478178728,
+      "diagramReduction": 27.719298245614034,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "lang": "en",
+      "mode": "dark",
+      "before": {
+        "height": 5293,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 453
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 524
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 691
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 897
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 3992,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(16, 29, 36)",
+        "languageBackground": "rgb(16, 29, 36)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 308
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 468
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 536
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 542
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 24.579633478178728,
+      "diagramReduction": 27.719298245614034,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "lang": "es",
+      "mode": "light",
+      "before": {
+        "height": 5334,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 474
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 524
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 691
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 916
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 4121,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(242, 245, 246)",
+        "languageBackground": "rgb(242, 245, 246)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 287
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 468
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 555
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 582
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 22.740907386576676,
+      "diagramReduction": 27.370441458733204,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "lang": "es",
+      "mode": "dark",
+      "before": {
+        "height": 5334,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 474
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 524
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 691
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 916
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 4121,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(16, 29, 36)",
+        "languageBackground": "rgb(16, 29, 36)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 287
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 468
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 555
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 582
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 22.740907386576676,
+      "diagramReduction": 27.370441458733204,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "mode": "light",
+      "before": {
+        "height": 5034,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 418
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 524
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 672
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 877
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 3694,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(242, 245, 246)",
+        "languageBackground": "rgb(242, 245, 246)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 248
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 375
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 433
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 525
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 26.618990862137466,
+      "diagramReduction": 36.531513448414294,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "mode": "dark",
+      "before": {
+        "height": 5034,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 418
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 524
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 672
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 877
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 3694,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(16, 29, 36)",
+        "languageBackground": "rgb(16, 29, 36)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 248
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 375
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 433
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 525
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 26.618990862137466,
+      "diagramReduction": 36.531513448414294,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "lang": "es",
+      "mode": "light",
+      "before": {
+        "height": 5040,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 418
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 506
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 672
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 877
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 3777,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(242, 245, 246)",
+        "languageBackground": "rgb(242, 245, 246)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 251
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 357
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 452
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 525
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 25.05952380952381,
+      "diagramReduction": 35.907804286291956,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "lang": "es",
+      "mode": "dark",
+      "before": {
+        "height": 5040,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 418
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 506
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 672
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 877
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 3777,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(16, 29, 36)",
+        "languageBackground": "rgb(16, 29, 36)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 251
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 357
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 452
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 525
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 25.05952380952381,
+      "diagramReduction": 35.907804286291956,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "mode": "light",
+      "before": {
+        "height": 3202,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 480
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 447
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 539
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 632
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 2874,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(242, 245, 246)",
+        "languageBackground": "rgb(242, 245, 246)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 386
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 375
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 448
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 544
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 10.243597751405371,
+      "diagramReduction": 16.44423260247855,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "mode": "dark",
+      "before": {
+        "height": 3202,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 480
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 447
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 539
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 632
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 2874,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(16, 29, 36)",
+        "languageBackground": "rgb(16, 29, 36)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 386
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 375
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 448
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 544
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 10.243597751405371,
+      "diagramReduction": 16.44423260247855,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "lang": "es",
+      "mode": "light",
+      "before": {
+        "height": 3282,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 518
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 449
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 539
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 672
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 2916,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(242, 245, 246)",
+        "languageBackground": "rgb(242, 245, 246)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 403
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 357
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 468
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 564
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 11.151736745886655,
+      "diagramReduction": 17.722681359044994,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "lang": "es",
+      "mode": "dark",
+      "before": {
+        "height": 3282,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 518
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 449
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 539
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 672
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 2916,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(16, 29, 36)",
+        "languageBackground": "rgb(16, 29, 36)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 403
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 357
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 468
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 564
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 11.151736745886655,
+      "diagramReduction": 17.722681359044994,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "mode": "light",
+      "before": {
+        "height": 3181,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 462
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 429
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 502
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 615
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 2889,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(242, 245, 246)",
+        "languageBackground": "rgb(242, 245, 246)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 386
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 357
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 431
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 527
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 9.17950330084879,
+      "diagramReduction": 15.288844621513944,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "mode": "dark",
+      "before": {
+        "height": 3181,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 462
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 429
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 502
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 615
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 2889,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "en",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(16, 29, 36)",
+        "languageBackground": "rgb(16, 29, 36)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 386
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 357
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 431
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 527
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 9.17950330084879,
+      "diagramReduction": 15.288844621513944,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "lang": "es",
+      "mode": "light",
+      "before": {
+        "height": 3181,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 462
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 429
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 502
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 615
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 2889,
+        "overflow": false,
+        "design": "10",
+        "mode": "light",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(242, 245, 246)",
+        "languageBackground": "rgb(242, 245, 246)",
+        "siteBackground": "rgb(242, 245, 246)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 386
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 357
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 431
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 527
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 9.17950330084879,
+      "diagramReduction": 15.288844621513944,
+      "themeIntegrated": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "lang": "es",
+      "mode": "dark",
+      "before": {
+        "height": 3181,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(255, 255, 255)",
+        "languageBackground": "rgb(255, 255, 255)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 462
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 429
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 502
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 615
+          }
+        ],
+        "errors": [],
+        "external": []
+      },
+      "after": {
+        "height": 2889,
+        "overflow": false,
+        "design": "10",
+        "mode": "dark",
+        "language": "es",
+        "projects": 3,
+        "jobs": 8,
+        "toolsBackground": "rgb(16, 29, 36)",
+        "languageBackground": "rgb(16, 29, 36)",
+        "siteBackground": "rgb(16, 29, 36)",
+        "diagrams": [
+          {
+            "selector": ".engineering-approach",
+            "height": 386
+          },
+          {
+            "selector": ".knowtrai-architecture",
+            "height": 357
+          },
+          {
+            "selector": ".boip-intelligence",
+            "height": 431
+          },
+          {
+            "selector": ".eqaf-framework",
+            "height": 527
+          }
+        ],
+        "accessibility": {
+          "violations": [],
+          "incomplete": []
+        },
+        "keyboardDisclosure": true,
+        "languageSwitch": true,
+        "themeSwitch": true,
+        "persistence": true,
+        "errors": [],
+        "external": []
+      },
+      "reduction": 9.17950330084879,
+      "diagramReduction": 15.288844621513944,
+      "themeIntegrated": true,
+      "pass": true
+    }
+  ],
+  "passed": 16,
+  "prototypesPassed": 9,
+  "prototypeErrors": [],
+  "manualAcceptance": "PENDING"
+}

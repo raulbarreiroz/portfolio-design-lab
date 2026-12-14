@@ -687,6 +687,222 @@ html.bds-lab #style,
 html.bds-lab label[for="style"] {
     display: revert !important;
 }
+
+/* BDS: final presentation refinement */
+
+/* 1. Public theme continuity */
+
+html:not(.bds-lab):has(#site[data-style="10"]) {
+  --shell-paper:#F2F5F6;
+  --shell-ink:#192D35;
+  --shell-line:#CAD8DC;
+  --shell-accent:#236A7B;
+  color-scheme:light;
+  background:var(--shell-paper);
+}
+
+html:not(.bds-lab):has(#site[data-style="10"][data-mode="dark"]) {
+  --shell-paper:#101D24;
+  --shell-ink:#E4EDF0;
+  --shell-line:#344B55;
+  --shell-accent:#82BDCE;
+  color-scheme:dark;
+}
+
+html:not(.bds-lab):has(#site[data-style="10"]) body,
+html:not(.bds-lab):has(#site[data-style="10"]) #tools {
+  background:var(--shell-paper);
+  color:var(--shell-ink);
+}
+
+html:not(.bds-lab):has(#site[data-style="10"]) #tools {
+  border-color:var(--shell-line);
+  padding:4px 18px;
+}
+
+html:not(.bds-lab):has(#site[data-style="10"]) #lang {
+  background:var(--shell-paper);
+  color:var(--shell-ink);
+  border-color:var(--shell-accent);
+}
+
+html:not(.bds-lab):has(#site[data-style="10"]) #lang:focus-visible {
+  outline:2px solid var(--shell-accent);
+  outline-offset:3px;
+}
+
+html:not(.bds-lab):has(#site[data-style="10"]) #stage {
+  margin:0 auto;
+  width:100%;
+  box-shadow:none;
+}
+
+/* 2. Compact technical illustrations */
+
+#site[data-style="10"] .engineering-flow {
+  gap:10px;
+}
+
+#site[data-style="10"] .engineering-step {
+  padding:10px;
+  gap:8px;
+  grid-template-columns:24px minmax(0,1fr);
+}
+
+#site[data-style="10"] .engineering-step:not(:last-child)::after {
+  height:11px;
+  left:21px;
+}
+
+#site[data-style="10"] figure figcaption {
+  margin-bottom:8px;
+}
+
+#site[data-style="10"] .engineering-caption,
+#site[data-style="10"] .ktr-caption {
+  margin-top:8px;
+}
+
+#site[data-style="10"] .knowtrai-architecture,
+#site[data-style="10"] .boip-intelligence,
+#site[data-style="10"] .eqaf-framework {
+  padding:12px;
+  gap:8px;
+}
+
+#site[data-style="10"] .ktr-layer,
+#site[data-style="10"] .boip-stage,
+#site[data-style="10"] .eqaf-stage {
+  padding:8px;
+}
+
+#site[data-style="10"] .ktr-connector,
+#site[data-style="10"] .eqaf-connector {
+  height:8px;
+}
+
+#site[data-style="10"] .ktr-contract {
+  margin:6px 0;
+  padding:8px;
+}
+
+#site[data-style="10"] .boip-stage-label,
+#site[data-style="10"] .eqaf-label {
+  margin-bottom:4px;
+}
+
+#site[data-style="10"] .boip-status,
+#site[data-style="10"] .eqaf-status {
+  margin-top:5px;
+}
+
+#site[data-style="10"] .boip-capabilities {
+  margin:6px 0;
+  gap:4px;
+}
+
+#site[data-style="10"] .boip-capabilities li {
+  padding:5px;
+}
+
+#site[data-style="10"] .eqaf-symbol {
+  width:20px;
+  height:20px;
+  margin-bottom:5px;
+}
+
+/* 3. Mobile vertical rhythm */
+
+@container(max-width:650px) {
+
+  #site[data-style="10"] header,
+  #site[data-style="10"] main,
+  #site[data-style="10"] footer {
+    padding-inline:16px;
+  }
+
+  #site[data-style="10"] header {
+    gap:8px;
+    padding-block:12px;
+  }
+
+  #site[data-style="10"] .hero {
+    padding-block:20px 24px;
+    gap:14px;
+  }
+
+  #site[data-style="10"] h1 {
+    margin-block:12px;
+  }
+
+  #site[data-style="10"] .cta {
+    margin-top:12px;
+  }
+
+  #site[data-style="10"] section {
+    padding-block:24px;
+  }
+
+  #site[data-style="10"] h2 {
+    margin-bottom:14px;
+  }
+
+  #site[data-style="10"] .projects {
+    gap:12px;
+  }
+
+  #site[data-style="10"] .project,
+  #site[data-style="10"] .project:first-child {
+    padding-block:12px;
+    gap:8px;
+  }
+
+  #site[data-style="10"] .engineering-approach {
+    padding:0;
+  }
+
+  #site[data-style="10"] .engineering-flow {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:6px;
+  }
+
+  #site[data-style="10"] .engineering-step {
+    grid-template-columns:1fr;
+    gap:3px;
+    padding:8px;
+    overflow-wrap:anywhere;
+  }
+
+  #site[data-style="10"] .engineering-step::after {
+    display:none;
+  }
+
+  #site[data-style="10"] .ktr-storage,
+  #site[data-style="10"] .boip-capabilities,
+  #site[data-style="10"] .boip-roadmap,
+  #site[data-style="10"] .eqaf-domains {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:6px;
+  }
+
+  #site[data-style="10"] .job {
+    padding-block:10px;
+    gap:3px;
+  }
+
+  #site[data-style="10"] footer {
+    gap:10px;
+  }
+}
+
+@container(max-width:340px) {
+
+  #site[data-style="10"] .ktr-storage,
+  #site[data-style="10"] .boip-roadmap {
+    grid-template-columns:1fr;
+  }
+}
+
 </style>
 <div id="tools"><strong>Portfolio / Design lab</strong><select id="style" aria-label="Diseño"></select><select id="lang" aria-label="Language / Idioma">
 <option value="system">Auto</option>
