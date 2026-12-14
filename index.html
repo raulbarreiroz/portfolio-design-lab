@@ -932,6 +932,28 @@ html:not(.bds-lab):has(#site[data-style="10"]) #tools {display:none}
  #site[data-style="10"] .project,#site[data-style="10"] .project:first-child {grid-template-columns:minmax(0,1fr)}
  #site[data-style="10"] .project > figure,#site[data-style="10"] .project > div:not(.detail),#site[data-style="10"] .project > button,#site[data-style="10"] .project > .detail {grid-column:1;grid-row:auto}
 }
+/* PR11: compact selectors; retain keyboard focus */
+html:not(.bds-lab) #site[data-style="10"] .visual-controls select {
+  min-height:32px;
+  padding:4px 7px;
+  font-size:12px;
+  box-shadow:none;
+}
+html:not(.bds-lab) #site[data-style="10"] .visual-controls select:focus:not(:focus-visible) {
+  outline:none;
+  box-shadow:none;
+}
+html:not(.bds-lab) #site[data-style="10"] .visual-controls select:focus-visible {
+  outline:2px solid var(--accent);
+  outline-offset:2px;
+}
+@media (pointer:coarse) {
+  html:not(.bds-lab) #site[data-style="10"] .visual-controls select {min-height:44px}
+}
+html:not(.bds-lab) #site[data-style="10"].pointer-controls .visual-controls select:focus {
+  outline:none;
+  box-shadow:none;
+}
 </style>
 <div id="tools"><strong>Portfolio / Design lab</strong><select id="style" aria-label="Diseño"></select><select id="lang" aria-label="Language / Idioma">
 <option value="system">Auto</option>
@@ -1552,6 +1574,10 @@ function contactLinks() {
   ];
   return '<div class="contact-links">'+links.map(([key,label,href])=>'<a data-contact="'+key+'" aria-label="'+label+'" title="'+label+'" href="'+href+'"'+(href.startsWith('https:')?' target="_blank" rel="noopener noreferrer"':'')+'><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'+icons[key]+'</svg></a>').join('')+'</div>';
 }
+document.addEventListener('pointerdown',event=>{
+  if(event.target.closest('.visual-controls select')) $('site').classList.add('pointer-controls');
+},true);
+document.addEventListener('keydown',()=> $('site').classList.remove('pointer-controls'),true);
 function render(){captureInteractionState();
 $('tools').append($('lang'));
 let t=themes[idx],s=$('site');s.removeAttribute('data-motion-ready');
