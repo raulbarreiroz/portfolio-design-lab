@@ -905,6 +905,8 @@ html:not(.bds-lab):has(#site[data-style="10"]) #stage {
 
 
 /* PR11: public identity and consistent project layout */
+#site[data-style="10"] .project:first-child {grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 24px}
+#site[data-style="10"] .project h3,#site[data-style="10"] .project:first-child h3 {font-size:clamp(28px,4cqw,52px)}
 html:not(.bds-lab):has(#site[data-style="10"]) #tools {display:none}
 #site[data-style="10"] .visual-controls {display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 #site[data-style="10"] .visual-controls select {min-height:44px;max-width:100%}
@@ -913,8 +915,13 @@ html:not(.bds-lab):has(#site[data-style="10"]) #tools {display:none}
 #site[data-style="10"] .projects {grid-template-columns:minmax(0,1fr)}
 #site[data-style="10"] .project {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:12px 24px}
 #site[data-style="10"] .project > figure {grid-column:1;grid-row:1 / 4;align-self:start;order:0}
+#site[data-style="10"] .project > div:not(.detail) {grid-row:1}
+#site[data-style="10"] .project > button {grid-row:2}
+#site[data-style="10"] .project > .detail {grid-row:3}
 #site[data-style="10"] .project > div:not(.detail),#site[data-style="10"] .project > button,#site[data-style="10"] .project > .detail {grid-column:2;grid-row:auto}
-#site[data-style="10"] .project > button {justify-self:start}
+#site[data-style="10"] .project > div:not(.detail) {grid-row:1}
+#site[data-style="10"] .project > button {justify-self:start;grid-row:2}
+#site[data-style="10"] .project > .detail {grid-row:3}
 #site[data-style="10"] .boip-intelligence,#site[data-style="10"] .eqaf-framework {gap:8px}
 #site[data-style="10"] .contact-invitation {min-width:0;flex:1 1 280px}
 #site[data-style="10"] .contact-links {display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
