@@ -41,6 +41,18 @@ const server = http.createServer((req,res)=>{
     for(const s of ['.engineering-approach','.knowtrai-architecture','.boip-intelligence','.eqaf-framework'])assert.equal(await page.locator(s).isVisible(),true);
     const fonts=await page.evaluate(async()=>{const out=[];for(const name of ['IBM Plex Sans','IBM Plex Mono']){const f=await document.fonts.load(`400 16px "${name}"`);out.push(f.length>0&&f.every(x=>x.status==='loaded'));}return out;});assert.deepEqual(fonts,[true,true]);
     await page.addScriptTag({content:axe.source});const a=await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));r.violations=a.violations.map(x=>({id:x.id,targets:x.nodes.map(n=>n.target)}));r.incomplete=a.incomplete.map(x=>x.id);assert.equal(r.violations.length,0);
+    assert.equal(await page.locator('.visual-controls #lang').count(),1);
+    assert.equal(await page.locator('.visual-controls #bds-mode').count(),1);
+    assert.equal(await page.locator('#contact .contact-links a').count(),5);
+    for(const [key,prefix] of [['github','https://github.com/'],['linkedin','https://www.linkedin.com/'],['mail','mailto:'],['whatsapp','https://wa.me/'],['phone','tel:']]){
+      const link=page.locator('#contact [data-contact="'+key+'"]');
+      assert.ok((await link.getAttribute('href')).startsWith(prefix));
+      assert.ok(await link.getAttribute('aria-label'));
+      assert.equal(await link.locator('svg').count(),1);
+      assert.equal((await link.innerText()).trim(),'');
+    }
+    assert.equal(await page.locator('.author-profile').count(),1);
+    assert.equal(await page.locator('.project > figure').count(),3);
     const b=page.locator('#bds-project-button-0'),d=page.locator('#bds-project-detail-0');assert.equal(await d.isHidden(),true);await b.focus();await page.keyboard.press('Enter');assert.equal(await d.isVisible(),true);await b.focus();await page.keyboard.press('Space');assert.equal(await d.isHidden(),true);
     const otherLang=lang==='en'?'es':'en',otherMode=mode==='light'?'dark':'light';await page.selectOption('#lang',otherLang);assert.equal(await page.locator('html').getAttribute('lang'),otherLang);await page.selectOption('#bds-mode',otherMode);assert.equal(await site.getAttribute('data-mode'),otherMode);await page.reload();assert.equal(await site.getAttribute('data-mode'),otherMode);assert.equal(await page.locator('html').getAttribute('lang'),otherLang);
     const active = async id => {
