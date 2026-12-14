@@ -954,6 +954,16 @@ html:not(.bds-lab) #site[data-style="10"].pointer-controls .visual-controls sele
   outline:none;
   box-shadow:none;
 }
+/* PR11: explicit input modality for native select focus */
+html:not(.bds-lab) #site[data-style="10"] .visual-controls {gap:16px}
+html:not(.bds-lab) #site[data-style="10"] .visual-controls select:focus {
+  outline:none !important;
+  box-shadow:none !important;
+}
+html.keyboard-controls:not(.bds-lab) #site[data-style="10"] .visual-controls select:focus {
+  outline:2px solid var(--accent) !important;
+  outline-offset:2px;
+}
 </style>
 <div id="tools"><strong>Portfolio / Design lab</strong><select id="style" aria-label="Diseño"></select><select id="lang" aria-label="Language / Idioma">
 <option value="system">Auto</option>
@@ -1574,10 +1584,11 @@ function contactLinks() {
   ];
   return '<div class="contact-links">'+links.map(([key,label,href])=>'<a data-contact="'+key+'" aria-label="'+label+'" title="'+label+'" href="'+href+'"'+(href.startsWith('https:')?' target="_blank" rel="noopener noreferrer"':'')+'><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'+icons[key]+'</svg></a>').join('')+'</div>';
 }
-document.addEventListener('pointerdown',event=>{
-  if(event.target.closest('.visual-controls select')) $('site').classList.add('pointer-controls');
+document.addEventListener('pointerdown',()=>document.documentElement.classList.remove('keyboard-controls'),true);
+document.addEventListener('mousedown',()=>document.documentElement.classList.remove('keyboard-controls'),true);
+document.addEventListener('keydown',event=>{
+  if(event.key==='Tab') document.documentElement.classList.add('keyboard-controls');
 },true);
-document.addEventListener('keydown',()=> $('site').classList.remove('pointer-controls'),true);
 function render(){captureInteractionState();
 $('tools').append($('lang'));
 let t=themes[idx],s=$('site');s.removeAttribute('data-motion-ready');
