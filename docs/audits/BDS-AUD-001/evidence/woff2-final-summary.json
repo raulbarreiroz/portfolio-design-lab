@@ -1,0 +1,156 @@
+{
+  "classification": "Local experimental evidence",
+  "upstream_revision": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+  "performance_measurements": 40,
+  "functional_passed": 16,
+  "isolation_passed": 18,
+  "glyph_passed": 2,
+  "groups": [
+    {
+      "width": 390,
+      "network": "allowed",
+      "C": {
+        "samples": 5,
+        "fcp": 136,
+        "lcp": 136,
+        "cls": 0,
+        "fontReady": 125.40000003576279,
+        "transferred": 714009,
+        "fontTransferred": 673200,
+        "validFontRuns": 5,
+        "javascriptErrors": 0,
+        "externalRequests": 0,
+        "failedRequests": 0,
+        "missingPaintMetrics": 0
+      },
+      "D": {
+        "samples": 5,
+        "fcp": 124,
+        "lcp": 124,
+        "cls": 0,
+        "fontReady": 111.19999998807907,
+        "transferred": 156990,
+        "fontTransferred": 115683,
+        "validFontRuns": 5,
+        "javascriptErrors": 0,
+        "externalRequests": 0,
+        "failedRequests": 0,
+        "missingPaintMetrics": 0
+      },
+      "fontReductionPercent": 82.81595365418895,
+      "targetMet": true
+    },
+    {
+      "width": 390,
+      "network": "blocked",
+      "C": {
+        "samples": 5,
+        "fcp": 120,
+        "lcp": 120,
+        "cls": 0.003236102496142702,
+        "fontReady": 133.5999999642372,
+        "transferred": 714009,
+        "fontTransferred": 673200,
+        "validFontRuns": 5,
+        "javascriptErrors": 0,
+        "externalRequests": 0,
+        "failedRequests": 0,
+        "missingPaintMetrics": 0
+      },
+      "D": {
+        "samples": 5,
+        "fcp": 128,
+        "lcp": 128,
+        "cls": 0.003236102496142702,
+        "fontReady": 151.19999998807907,
+        "transferred": 156990,
+        "fontTransferred": 115683,
+        "validFontRuns": 5,
+        "javascriptErrors": 0,
+        "externalRequests": 0,
+        "failedRequests": 0,
+        "missingPaintMetrics": 0
+      },
+      "fontReductionPercent": 82.81595365418895,
+      "targetMet": true
+    },
+    {
+      "width": 1440,
+      "network": "allowed",
+      "C": {
+        "samples": 5,
+        "fcp": 164,
+        "lcp": 164,
+        "cls": 0,
+        "fontReady": 139.80000001192093,
+        "transferred": 714009,
+        "fontTransferred": 673200,
+        "validFontRuns": 5,
+        "javascriptErrors": 0,
+        "externalRequests": 0,
+        "failedRequests": 0,
+        "missingPaintMetrics": 0
+      },
+      "D": {
+        "samples": 5,
+        "fcp": 164,
+        "lcp": 164,
+        "cls": 0,
+        "fontReady": 138.0999999642372,
+        "transferred": 156990,
+        "fontTransferred": 115683,
+        "validFontRuns": 5,
+        "javascriptErrors": 0,
+        "externalRequests": 0,
+        "failedRequests": 0,
+        "missingPaintMetrics": 0
+      },
+      "fontReductionPercent": 82.81595365418895,
+      "targetMet": true
+    },
+    {
+      "width": 1440,
+      "network": "blocked",
+      "C": {
+        "samples": 5,
+        "fcp": 140,
+        "lcp": 140,
+        "cls": 0.00047858796296296294,
+        "fontReady": 139.89999997615814,
+        "transferred": 714009,
+        "fontTransferred": 673200,
+        "validFontRuns": 5,
+        "javascriptErrors": 0,
+        "externalRequests": 0,
+        "failedRequests": 0,
+        "missingPaintMetrics": 0
+      },
+      "D": {
+        "samples": 5,
+        "fcp": 180,
+        "lcp": 180,
+        "cls": 0.00047858796296296294,
+        "fontReady": 195.4000000357628,
+        "transferred": 156990,
+        "fontTransferred": 115683,
+        "validFontRuns": 5,
+        "javascriptErrors": 0,
+        "externalRequests": 0,
+        "failedRequests": 0,
+        "missingPaintMetrics": 0
+      },
+      "fontReductionPercent": 82.81595365418895,
+      "targetMet": true
+    }
+  ],
+  "limitations": [
+    "Local HTTP without network or CPU throttling",
+    "Observed cumulative CLS, not official session-window CLS",
+    "Font-ready timestamp sampled after load",
+    "Five repetitions per performance group",
+    "Synthetic glyph probe excluded from performance runs",
+    "Manual visual and accessibility acceptance pending"
+  ],
+  "decision": "Adopt official WOFF2 subsets",
+  "final_acceptance": "PENDING"
+}

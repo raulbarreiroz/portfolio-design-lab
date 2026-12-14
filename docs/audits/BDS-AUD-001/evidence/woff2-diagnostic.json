@@ -1,0 +1,60 @@
+[
+  {
+    "source": "IBMPlexSans[wdth,wght].ttf",
+    "checks": {
+      "source_integrity": true,
+      "candidate_integrity": true,
+      "table_inventory": true,
+      "character_mapping": true,
+      "glyph_order": true,
+      "horizontal_metrics": true,
+      "name_records": true
+    },
+    "removed_tables": [],
+    "added_tables": [],
+    "different_binary_tables": [
+      "head"
+    ],
+    "head_differences": {
+      "checkSumAdjustment": {
+        "original": "2806932627",
+        "converted": "4070929387"
+      },
+      "flags": {
+        "original": "10",
+        "converted": "2058"
+      }
+    }
+  },
+  {
+    "source": "IBMPlexMono-Regular.ttf",
+    "checks": {
+      "source_integrity": true,
+      "candidate_integrity": true,
+      "table_inventory": false,
+      "character_mapping": true,
+      "glyph_order": true,
+      "horizontal_metrics": true,
+      "name_records": true
+    },
+    "removed_tables": [
+      "DSIG"
+    ],
+    "added_tables": [],
+    "different_binary_tables": [
+      "glyf",
+      "head",
+      "loca"
+    ],
+    "head_differences": {
+      "checkSumAdjustment": {
+        "original": "3899335605",
+        "converted": "482245686"
+      },
+      "flags": {
+        "original": "9",
+        "converted": "2057"
+      }
+    }
+  }
+]

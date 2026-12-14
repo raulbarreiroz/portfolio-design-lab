@@ -1,0 +1,22 @@
+{
+  "classification": "implementation pending validation",
+  "scope": [
+    "L2-T05",
+    "L2-T06"
+  ],
+  "baseline": {
+    "320-en": 5652,
+    "320-es": 5671,
+    "390-en": 5405,
+    "390-es": 5490,
+    "1440-es": 3238
+  },
+  "mobile_target_reduction_percent": 10,
+  "target_classification": "proposed",
+  "illustrations_removed": 0,
+  "typographic_sizes_changed": false,
+  "other_designs_markup_preserved": true,
+  "browser_validation": "PENDING",
+  "desktop_visual_validation": "PENDING",
+  "final_acceptance": false
+}
