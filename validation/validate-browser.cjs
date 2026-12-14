@@ -43,8 +43,8 @@ const server = http.createServer((req,res)=>{
     await page.addScriptTag({content:axe.source});const a=await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));r.violations=a.violations.map(x=>({id:x.id,targets:x.nodes.map(n=>n.target)}));r.incomplete=a.incomplete.map(x=>x.id);assert.equal(r.violations.length,0);
     assert.equal(await page.locator('.visual-controls #lang').count(),1);
     assert.equal(await page.locator('.visual-controls #bds-mode').count(),1);
-    assert.equal(await page.locator('#contact .contact-links a').count(),5);
-    for(const [key,prefix] of [['github','https://github.com/'],['linkedin','https://www.linkedin.com/'],['mail','mailto:'],['whatsapp','https://wa.me/'],['phone','tel:']]){
+    assert.equal(await page.locator('#contact .contact-links a').count(),4);
+    for(const [key,prefix] of [['github','https://github.com/'],['linkedin','https://www.linkedin.com/'],['mail','mailto:'],['whatsapp','https://wa.me/']]){
       const link=page.locator('#contact [data-contact="'+key+'"]');
       assert.ok((await link.getAttribute('href')).startsWith(prefix));
       assert.ok(await link.getAttribute('aria-label'));
