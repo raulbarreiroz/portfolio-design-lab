@@ -104,3 +104,19 @@ Limitations:
 - Updated regression and microinteraction validators passed.
 - No new production dependencies.
 - Manual visual and accessibility acceptance pending.
+
+## Design 10 — Engineering Hero
+
+- Owner selected alternative C: Engineering approach.
+- Replaced the generic Hero illustration with semantic HTML.
+- Four conceptual engineering stages.
+- English and Spanish supported.
+- Existing visual identity and theme preferences preserved.
+- Original illustration generator and project artwork preserved.
+- Designs 1–9 remain isolated.
+- Composition and microinteraction regression validators passed.
+- Hero acceptance matrix: 16/16 passed.
+- No new production dependencies.
+- No AI-generated image assets.
+- Manual visual acceptance pending.
+- Full manual accessibility acceptance pending.
