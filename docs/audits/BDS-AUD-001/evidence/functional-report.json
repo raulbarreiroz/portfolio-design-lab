@@ -1,0 +1,300 @@
+{
+  "revision": "44ea2f667b9f644ea7debb7aa07d05da66b77a87",
+  "classification": "historical baseline",
+  "browser": "160.0.8195.19",
+  "node": "v22.23.2",
+  "axe_version": "4.14.1",
+  "configurations": [
+    {
+      "key": "320-en-light",
+      "width": 320,
+      "language": "en",
+      "mode": "light",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "320-en-dark",
+      "width": 320,
+      "language": "en",
+      "mode": "dark",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "320-es-light",
+      "width": 320,
+      "language": "es",
+      "mode": "light",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "320-es-dark",
+      "width": 320,
+      "language": "es",
+      "mode": "dark",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "390-en-light",
+      "width": 390,
+      "language": "en",
+      "mode": "light",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "390-en-dark",
+      "width": 390,
+      "language": "en",
+      "mode": "dark",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "390-es-light",
+      "width": 390,
+      "language": "es",
+      "mode": "light",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "390-es-dark",
+      "width": 390,
+      "language": "es",
+      "mode": "dark",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "768-en-light",
+      "width": 768,
+      "language": "en",
+      "mode": "light",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "768-en-dark",
+      "width": 768,
+      "language": "en",
+      "mode": "dark",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "768-es-light",
+      "width": 768,
+      "language": "es",
+      "mode": "light",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "768-es-dark",
+      "width": 768,
+      "language": "es",
+      "mode": "dark",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "1440-en-light",
+      "width": 1440,
+      "language": "en",
+      "mode": "light",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "1440-en-dark",
+      "width": 1440,
+      "language": "en",
+      "mode": "dark",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "1440-es-light",
+      "width": 1440,
+      "language": "es",
+      "mode": "light",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    },
+    {
+      "key": "1440-es-dark",
+      "width": 1440,
+      "language": "es",
+      "mode": "dark",
+      "passed": true,
+      "overflow": false,
+      "components": {
+        "hero": 1,
+        "knowtrai": 1,
+        "boip": 1,
+        "eqaf": 1
+      },
+      "violation_count": 0,
+      "incomplete_count": 0
+    }
+  ],
+  "javascript_error_count": 0,
+  "performance": [
+    {
+      "run": 1,
+      "elapsed_ms": 1010
+    },
+    {
+      "run": 2,
+      "elapsed_ms": 835
+    },
+    {
+      "run": 3,
+      "elapsed_ms": 820
+    },
+    {
+      "run": 4,
+      "elapsed_ms": 1133
+    },
+    {
+      "run": 5,
+      "elapsed_ms": 1000
+    }
+  ],
+  "offline": {
+    "design": "10",
+    "projects": 3,
+    "overflow": false
+  },
+  "offline_error_count": 0,
+  "limitations": [
+    "Local browser execution.",
+    "Automated accessibility checks only.",
+    "Not a production performance benchmark.",
+    "No final BDS acceptance."
+  ]
+}

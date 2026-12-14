@@ -172,3 +172,17 @@ Limitations:
 - EQAF acceptance matrix: 16/16 passed.
 - No new production dependencies.
 - Manual visual and accessibility acceptance pending.
+
+
+## BDS-AUD-001 — Documentation reconciliation
+
+- Baseline: 44ea2f667b9f644ea7debb7aa07d05da66b77a87.
+- DESIGN.md reconciled with the recorded approved direction.
+- Historical decisions retained without rewriting.
+- Historical automated evidence separated from final acceptance.
+- Evidence publication policy proposed.
+- Visual evidence metadata reviewed.
+- Original compressed image data preserved.
+- Final visual privacy and publication approval pending.
+- No production HTML, CSS or JavaScript changes.
+- No final BDS score claimed.
