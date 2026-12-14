@@ -1580,7 +1580,6 @@ function contactLinks() {
     ['linkedin','LinkedIn','https://www.linkedin.com/in/edison-ra%C3%BAl-barreiro-zambrano-b1ba6b11b'],
     ['mail',tr('Email','Correo electrónico'),'mailto:Raul95ml@hotmail.com'],
     ['whatsapp','WhatsApp','https://wa.me/593969015892?text='+encodeURIComponent(tr('Hello Edison, I visited your portfolio and would like to talk.','Hola Edison, he visitado tu portafolio y me gustaría conversar contigo.'))],
-    ['phone',tr('Call','Llamar'),'tel:+593969015892']
   ];
   return '<div class="contact-links">'+links.map(([key,label,href])=>'<a data-contact="'+key+'" aria-label="'+label+'" title="'+label+'" href="'+href+'"'+(href.startsWith('https:')?' target="_blank" rel="noopener noreferrer"':'')+'><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'+icons[key]+'</svg></a>').join('')+'</div>';
 }
