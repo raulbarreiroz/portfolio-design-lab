@@ -120,3 +120,18 @@ Limitations:
 - No AI-generated image assets.
 - Manual visual acceptance pending.
 - Full manual accessibility acceptance pending.
+
+## Design 10 — KnowtrAI architecture
+
+- Replaced the generic KnowtrAI illustration with semantic HTML.
+- Based on documented frontend, backend and persistence decisions.
+- PostgreSQL and Drizzle presented as production architecture target.
+- JSON presented as local/testing fallback.
+- Shared TypeScript contracts represented as a cross-layer concern.
+- No infrastructure endpoints or private configuration disclosed.
+- No assertion of completed operational or security validation.
+- Hero, BOIP, EQAF and designs 1–9 preserved.
+- Composition and microinteraction regression validators passed.
+- KnowtrAI acceptance matrix: 16/16 passed.
+- No new production dependencies.
+- Manual visual and accessibility acceptance pending.

@@ -302,6 +302,83 @@ html:has(#site[data-style="10"]) {
   }
 }
 
+
+/* Design 10: KnowtrAI architecture */
+#site[data-style="10"] .knowtrai-architecture {
+  min-width:0;
+  margin:0;
+  padding:18px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  grid-column:1;
+  grid-row:1 / 3;
+  align-self:start;
+}
+
+#site[data-style="10"] .knowtrai-architecture figcaption {
+  font:11px var(--meta-font);
+  color:var(--accent);
+  margin-bottom:18px;
+}
+
+#site[data-style="10"] .ktr-layer {
+  border:1px solid var(--line);
+  background:var(--paper);
+  padding:12px;
+  min-width:0;
+  overflow-wrap:anywhere;
+}
+
+#site[data-style="10"] .ktr-layer strong {
+  display:block;
+  font-size:14px;
+  line-height:1.4;
+}
+
+#site[data-style="10"] .ktr-layer p {
+  font-size:12px;
+  margin-top:5px;
+}
+
+#site[data-style="10"] .ktr-connector {
+  width:1px;
+  height:16px;
+  margin:auto;
+  background:var(--accent);
+}
+
+#site[data-style="10"] .ktr-contract {
+  margin:10px 0;
+  padding:10px;
+  border:1px dashed var(--accent);
+  font-size:12px;
+}
+
+#site[data-style="10"] .ktr-storage {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+}
+
+#site[data-style="10"] .ktr-caption {
+  font-size:11px;
+  margin-top:16px;
+}
+
+@container(max-width:650px) {
+  #site[data-style="10"] .knowtrai-architecture {
+    grid-column:1;
+    grid-row:auto;
+    padding:12px;
+  }
+}
+
+@container(max-width:380px) {
+  #site[data-style="10"] .ktr-storage {
+    grid-template-columns:1fr;
+  }
+}
+
 </style><div id="tools"><strong>Portfolio / Design lab</strong><select id="style" aria-label="Diseño"></select><select id="lang" aria-label="Language / Idioma">
 <option value="system">Auto</option>
 <option value="en">English</option>
@@ -644,9 +721,59 @@ function engineeringApproach() {
   </figure>`;
 }
 
+
+function knowtraiArchitecture() {
+  return `<figure class="knowtrai-architecture">
+    <figcaption>
+      ${tr('DOCUMENTED ARCHITECTURE','ARQUITECTURA DOCUMENTADA')}
+    </figcaption>
+
+    <div class="ktr-layer">
+      <strong>${tr('Presentation layer','Capa de presentación')}</strong>
+      <p>TypeScript · Vite · Tailwind CSS</p>
+    </div>
+
+    <div class="ktr-contract">
+      ${tr(
+        'Shared TypeScript contracts',
+        'Contratos TypeScript compartidos'
+      )}
+    </div>
+
+    <div class="ktr-connector" aria-hidden="true"></div>
+
+    <div class="ktr-layer">
+      <strong>${tr('Application layer','Capa de aplicación')}</strong>
+      <p>Node.js · Express</p>
+    </div>
+
+    <div class="ktr-connector" aria-hidden="true"></div>
+
+    <div class="ktr-storage">
+      <div class="ktr-layer">
+        <strong>PostgreSQL</strong>
+        <p>Drizzle ORM</p>
+        <p>${tr('Production target','Objetivo de producción')}</p>
+      </div>
+      <div class="ktr-layer">
+        <strong>JSON</strong>
+        <p>${tr('Fallback storage','Persistencia alternativa')}</p>
+        <p>${tr('Local / testing','Local / pruebas')}</p>
+      </div>
+    </div>
+
+    <p class="ktr-caption">
+      ${tr(
+        'Conceptual architecture. Operational validation remains in progress.',
+        'Arquitectura conceptual. Validación operativa en curso.'
+      )}
+    </p>
+  </figure>`;
+}
+
 function render(){captureInteractionState();
 let t=themes[idx],s=$('site');s.removeAttribute('data-motion-ready');
-s.dataset.style=idx+1;s.style.cssText=`--paper:${t[1]};--ink:${t[2]};--accent:${t[3]};--line:${t[4]};--panel:${t[5]};--body:${t[6]};--heading:${t[7]}`;document.documentElement.lang=en?'en':'es';let projects=[['KnowtrAI',tr('Deployed · Under improvement','Desplegado · En mejora'),tr('Software architecture, deployment and operational reliability.','Arquitectura de software, despliegue y confiabilidad operativa.'),tr('A deployed project with known limitations. Public technical evidence will be added after review.','Proyecto desplegado con limitaciones conocidas. La evidencia pública se añadirá tras revisión.')],['BOIP',tr('In development','En desarrollo'),tr('Business opportunity intelligence through data engineering and applied AI.','Inteligencia de oportunidades empresariales mediante ingeniería de datos e IA aplicada.'),tr('Data foundation and governance work; RAG, agents and evaluation are planned capabilities.','Trabajo de base de datos y gobernanza; RAG, agentes y evaluación son capacidades previstas.')],['EQAF',tr('Planned','Planificado'),tr('Enterprise quality assurance and AI evaluation framework.','Framework de aseguramiento de calidad empresarial y evaluación de IA.'),tr('Proposed scope: automated API tests, security, performance and AI evaluation.','Alcance propuesto: pruebas automatizadas de API, seguridad, rendimiento y evaluación de IA.')]];s.innerHTML=`<header><a class="brand" href="#home">E. R. Barreiro${idx===1?'_':''}</a><nav><a href="#work">${tr('Work','Proyectos')}</a><a href="#experience">${tr('Experience','Experiencia')}</a><a href="#lab">Lab</a><a href="#contact">${tr('Contact','Contacto')}</a></nav>${visualControls()}</header><main id="home"><div class="hero"><div><div class="eyebrow">Guayaquil, Ecuador / ${tr('Software · Data · AI · Quality','Software · Datos · IA · Calidad')}</div><h1>${t[en?8:9]}</h1><p>${tr('I’m Edison Raúl Barreiro Zambrano. I work across software engineering, data and applied AI to solve business problems.','Soy Edison Raúl Barreiro Zambrano. Trabajo en ingeniería de software, datos e IA aplicada para resolver problemas empresariales.')}</p><a class="cta" href="#work">${tr('Explore selected work','Explorar proyectos')} ↗</a></div>${idx===9?engineeringApproach():art(idx)}</div><section id="work"><h2>01 / ${tr('Selected work','Proyectos seleccionados')}</h2><div class="projects">${projects.map((p,i)=>`<article class="project">${art((idx+i+2)%10)}<div><div class="meta">${p[1]}</div><h3>${p[0]}</h3><p>${p[2]}</p></div><button aria-expanded="false" onclick="let d=this.nextElementSibling;d.hidden=!d.hidden;this.setAttribute('aria-expanded',!d.hidden)">${tr('Details','Detalles')} ↗</button><div class="detail" hidden><p>${p[3]}</p><p class="meta">${tr('Private source code · Public case study pending','Código privado · Caso de estudio público pendiente')}</p></div></article>`).join('')}</div></section><section id="experience"><h2>02 / ${tr('Professional practice','Trayectoria profesional')}</h2><div class="experience">${[['2026 — '+tr('Now','Actualidad'),'Attribyte',tr('Software & AI','Software e IA')],['2025 — '+tr('Now','Actualidad'),'OSDental',tr('Software engineering','Ingeniería de software')],['2024 — 2025','Lanec',tr('Enterprise systems','Sistemas empresariales')],['2023 — 2024','Banco Guayaquil',tr('Data & automation','Datos y automatización')]].map(j=>`<div class="job"><div class="meta">${j[0]}</div><h3>${j[1]}</h3><p>${j[2]}</p></div>`).join('')}</div></section><section id="lab"><h2>03 / ${tr('Field notes & experiments','Notas y experimentos')}</h2><div class="notes">${[tr('RAG evaluation','Evaluación RAG'),tr('SQL performance','Rendimiento SQL'),tr('Reliable AI agents','Agentes de IA confiables'),tr('Quality engineering','Ingeniería de calidad')].map(n=>`<div class="note">${n} <span class="meta"> / ${tr('Planned','Previsto')}</span></div>`).join('')}</div></section></main><footer id="contact"><strong>Edison R. Barreiro</strong><a href="https://github.com/raulbarreiroz" target="_blank" rel="noopener">GitHub ↗</a><span>${tr('Design prototype · Not published','Prototipo de diseño · No publicado')}</span></footer>`;bindVisualControls();bindMicrointeractions();$('favorite').textContent=(fav.includes(idx)?'★ ':'☆ ')+tr('Favorite','Favorito');
+s.dataset.style=idx+1;s.style.cssText=`--paper:${t[1]};--ink:${t[2]};--accent:${t[3]};--line:${t[4]};--panel:${t[5]};--body:${t[6]};--heading:${t[7]}`;document.documentElement.lang=en?'en':'es';let projects=[['KnowtrAI',tr('Deployed · Under improvement','Desplegado · En mejora'),tr('Software architecture, deployment and operational reliability.','Arquitectura de software, despliegue y confiabilidad operativa.'),tr('A deployed project with known limitations. Public technical evidence will be added after review.','Proyecto desplegado con limitaciones conocidas. La evidencia pública se añadirá tras revisión.')],['BOIP',tr('In development','En desarrollo'),tr('Business opportunity intelligence through data engineering and applied AI.','Inteligencia de oportunidades empresariales mediante ingeniería de datos e IA aplicada.'),tr('Data foundation and governance work; RAG, agents and evaluation are planned capabilities.','Trabajo de base de datos y gobernanza; RAG, agentes y evaluación son capacidades previstas.')],['EQAF',tr('Planned','Planificado'),tr('Enterprise quality assurance and AI evaluation framework.','Framework de aseguramiento de calidad empresarial y evaluación de IA.'),tr('Proposed scope: automated API tests, security, performance and AI evaluation.','Alcance propuesto: pruebas automatizadas de API, seguridad, rendimiento y evaluación de IA.')]];s.innerHTML=`<header><a class="brand" href="#home">E. R. Barreiro${idx===1?'_':''}</a><nav><a href="#work">${tr('Work','Proyectos')}</a><a href="#experience">${tr('Experience','Experiencia')}</a><a href="#lab">Lab</a><a href="#contact">${tr('Contact','Contacto')}</a></nav>${visualControls()}</header><main id="home"><div class="hero"><div><div class="eyebrow">Guayaquil, Ecuador / ${tr('Software · Data · AI · Quality','Software · Datos · IA · Calidad')}</div><h1>${t[en?8:9]}</h1><p>${tr('I’m Edison Raúl Barreiro Zambrano. I work across software engineering, data and applied AI to solve business problems.','Soy Edison Raúl Barreiro Zambrano. Trabajo en ingeniería de software, datos e IA aplicada para resolver problemas empresariales.')}</p><a class="cta" href="#work">${tr('Explore selected work','Explorar proyectos')} ↗</a></div>${idx===9?engineeringApproach():art(idx)}</div><section id="work"><h2>01 / ${tr('Selected work','Proyectos seleccionados')}</h2><div class="projects">${projects.map((p,i)=>`<article class="project">${idx===9&&i===0?knowtraiArchitecture():art((idx+i+2)%10)}<div><div class="meta">${p[1]}</div><h3>${p[0]}</h3><p>${p[2]}</p></div><button aria-expanded="false" onclick="let d=this.nextElementSibling;d.hidden=!d.hidden;this.setAttribute('aria-expanded',!d.hidden)">${tr('Details','Detalles')} ↗</button><div class="detail" hidden><p>${p[3]}</p><p class="meta">${tr('Private source code · Public case study pending','Código privado · Caso de estudio público pendiente')}</p></div></article>`).join('')}</div></section><section id="experience"><h2>02 / ${tr('Professional practice','Trayectoria profesional')}</h2><div class="experience">${[['2026 — '+tr('Now','Actualidad'),'Attribyte',tr('Software & AI','Software e IA')],['2025 — '+tr('Now','Actualidad'),'OSDental',tr('Software engineering','Ingeniería de software')],['2024 — 2025','Lanec',tr('Enterprise systems','Sistemas empresariales')],['2023 — 2024','Banco Guayaquil',tr('Data & automation','Datos y automatización')]].map(j=>`<div class="job"><div class="meta">${j[0]}</div><h3>${j[1]}</h3><p>${j[2]}</p></div>`).join('')}</div></section><section id="lab"><h2>03 / ${tr('Field notes & experiments','Notas y experimentos')}</h2><div class="notes">${[tr('RAG evaluation','Evaluación RAG'),tr('SQL performance','Rendimiento SQL'),tr('Reliable AI agents','Agentes de IA confiables'),tr('Quality engineering','Ingeniería de calidad')].map(n=>`<div class="note">${n} <span class="meta"> / ${tr('Planned','Previsto')}</span></div>`).join('')}</div></section></main><footer id="contact"><strong>Edison R. Barreiro</strong><a href="https://github.com/raulbarreiroz" target="_blank" rel="noopener">GitHub ↗</a><span>${tr('Design prototype · Not published','Prototipo de diseño · No publicado')}</span></footer>`;bindVisualControls();bindMicrointeractions();$('favorite').textContent=(fav.includes(idx)?'★ ':'☆ ')+tr('Favorite','Favorito');
 $('saved').textContent=tr('Favorites: ','Favoritos: ')+fav.map(i=>i+1).join(', ');
 $('style').setAttribute('aria-label',tr('Design','Diseño'));
 document.querySelector('[data-size="100%"]').textContent=tr('Desktop','Escritorio');
