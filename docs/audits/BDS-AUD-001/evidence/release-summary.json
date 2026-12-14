@@ -1,0 +1,10 @@
+{
+  "classification": "Release candidate validation",
+  "html_sha256": "135ec90c3cca7eb12163e3ed56c6efeace3236c29caac93e04d32ff8f9cb1c26",
+  "browser": "160.0.8195.19",
+  "functional_passed": 16,
+  "prototype_switches_passed": 9,
+  "javascript_errors": 0,
+  "manual_acceptance": "PENDING",
+  "merge_authorized": false
+}

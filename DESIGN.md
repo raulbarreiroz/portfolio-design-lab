@@ -1,7 +1,65 @@
 # Design direction — v1.1.0
-Status: baseline approved for exploration; visual choices pending owner acceptance.
-Design 10 (Hybrid / Interactive) is the candidate. Keep its existing illustrations until individual replacement is approved. Preserve other nine designs.
-Candidate palette: Ink and petroleum. Light: background #F2F5F6, text #192D35, accent #236A7B, divider #CAD8DC. Dark: background #101D24, text #E4EDF0, accent #82BDCE, divider #344B55. Panel colors and focus tokens TBD; verify contrast before approval. Palette is not yet approved.
-Typography candidates: IBM Plex Sans/Mono; Instrument Serif/Manrope; Bricolage Grotesque/Source Sans 3; Sora/DM Sans. Compare actual fonts, licenses and loading cost. No final selection.
-Composition candidate: feature KnowtrAI based on deployment evidence; BOIP and EQAF secondary with honest status. Avoid identical cards. Maintain bilingual navigation, responsive layout and purposeful interactions. Theme switch inside site; persist preference, honor system preference initially, preserve focus and content state.
-Record approved changes in docs/design-decisions.md. No claim of AI authorship detection.
+
+Status: approved visual direction; final BDS acceptance pending.
+
+## Scope
+
+Design 10 is the selected default prototype.
+Preserve designs 1–9 and their original artwork.
+
+## Visual identity
+
+Owner-approved palette: Ink and Petroleum.
+
+| Token | Light | Dark |
+|---|---|---|
+| Background | #F2F5F6 | #101D24 |
+| Text | #192D35 | #E4EDF0 |
+| Accent | #236A7B | #82BDCE |
+| Divider | #CAD8DC | #344B55 |
+| Panel | #E0EAED | #1C303A |
+
+Selected typography: IBM Plex Sans and IBM Plex Mono.
+
+External font dependency remains subject to remediation.
+Font provenance and redistribution evidence must be retained.
+
+## Composition
+
+- Asymmetric editorial composition.
+- Featured KnowtrAI project.
+- Secondary BOIP and EQAF projects.
+- Professional experience presented as editorial rows.
+- Bilingual navigation and content.
+- Responsive layout.
+
+## Interaction
+
+- System theme and browser language by default.
+- English and Spanish supported.
+- Manual preferences persisted locally.
+- Accessible project disclosure.
+- Reduced-motion support.
+- Preserve focus and content state where applicable.
+
+## Approved illustration replacements
+
+- Hero: conceptual engineering approach.
+- KnowtrAI: documented conceptual architecture.
+- BOIP: business opportunity intelligence.
+- EQAF: planned quality framework.
+
+Preserve other prototype illustrations.
+
+## Truthfulness and quality
+
+Distinguish implemented, developing and planned capabilities.
+Do not disclose private configuration or invent metrics.
+No claim of AI authorship detection.
+
+Historical decisions remain in docs/design-decisions.md.
+Audit evidence is tracked in docs/audits/BDS-AUD-001.
+
+Automated evidence does not establish final BDS acceptance.
+Manual accessibility, provenance, performance comparison
+and owner visual acceptance remain required.

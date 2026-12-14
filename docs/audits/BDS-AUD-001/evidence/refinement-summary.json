@@ -1,0 +1,17 @@
+{
+  "classification": "Final presentation refinement",
+  "baseline_commit": "319309dda4c5495dfee5f6cd304ef5fba519b715",
+  "baseline_html_sha256": "135ec90c3cca7eb12163e3ed56c6efeace3236c29caac93e04d32ff8f9cb1c26",
+  "candidate_html_sha256": "fd46898c7c1d466397b99c0b29b12329125b2fb3e2139e09560768971d6b6500",
+  "comparison_report_sha256": "2a02b9de7afd3c58568b225c619f3f7c386aba2e0095fe1281c8e64b6c065e6e",
+  "evidence_binding": "Retrospective local association",
+  "browser": "160.0.8195.19",
+  "functional_passed": 16,
+  "prototypes_passed": 9,
+  "theme_integration_passed": 16,
+  "javascript_errors": 0,
+  "mobile_390_height_reduction_pct": 25.839257335830638,
+  "mobile_390_diagram_reduction_pct": 36.219658867353125,
+  "manual_acceptance": "PENDING",
+  "merge_authorized": false
+}

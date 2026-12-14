@@ -557,11 +557,360 @@ html:has(#site[data-style="10"]) {
   }
 }
 
-</style><div id="tools"><strong>Portfolio / Design lab</strong><select id="style" aria-label="Diseño"></select><select id="lang" aria-label="Language / Idioma">
+
+@font-face {
+  font-family: 'IBM Plex Sans';
+  src: url('assets/fonts/ibm-plex-sans-variable.woff2')
+       format('woff2');
+  font-style: normal;
+  font-weight: 100 700;
+  font-stretch: 85% 100%;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('assets/fonts/ibm-plex-mono-regular.woff2')
+       format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+
+/* BDS: Mobile hierarchy and density */
+
+@container(max-width:650px) {
+  #site[data-style="10"] header {
+    padding-block:16px;
+    gap:12px;
+  }
+
+  #site[data-style="10"] main,
+  #site[data-style="10"] footer {
+    padding-block:16px;
+  }
+
+  #site[data-style="10"] .hero {
+    padding-block:28px 32px;
+    gap:20px;
+  }
+
+  #site[data-style="10"] .projects {
+    gap:16px;
+  }
+
+  #site[data-style="10"] .project,
+  #site[data-style="10"] .project:first-child {
+    grid-template-columns:minmax(0,1fr);
+    gap:12px;
+    padding-block:16px;
+  }
+
+  #site[data-style="10"] .project > * {
+    grid-column:1;
+    grid-row:auto;
+  }
+
+  #site[data-style="10"] .engineering-approach,
+  #site[data-style="10"] .knowtrai-architecture,
+  #site[data-style="10"] .boip-intelligence,
+  #site[data-style="10"] .eqaf-framework {
+    margin-block:0;
+    padding:12px;
+  }
+
+  #site[data-style="10"] .engineering-step,
+  #site[data-style="10"] .ktr-layer,
+  #site[data-style="10"] .boip-stage,
+  #site[data-style="10"] .eqaf-stage,
+  #site[data-style="10"] .eqaf-domain {
+    padding:10px;
+  }
+
+  #site[data-style="10"] .job {
+    padding-block:16px;
+  }
+}
+
+/* Preserve the original desktop visual arrangement. */
+@container(min-width:651px) {
+  #site[data-style="10"] .project > figure {
+    order:-1;
+  }
+}
+
+
+/* BDS: official U+2197 coverage */
+
+@font-face {
+  font-family: 'IBM Plex Sans';
+  src: url('assets/fonts/ibm-plex-sans-pi.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 700;
+  font-stretch: 85% 100%;
+  font-display: swap;
+  unicode-range: U+2197;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('assets/fonts/ibm-plex-mono-pi.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: normal;
+  font-display: swap;
+  unicode-range: U+2197;
+}
+
+
+/* BDS: public portfolio presentation */
+#style,
+label[for="style"] {
+    display: none !important;
+}
+
+
+html:not(.bds-lab) #tools {
+    position: static;
+    justify-content: flex-end;
+    padding: 8px 18px;
+}
+html:not(.bds-lab) #tools > :not(#lang) {
+    display: none !important;
+}
+html:not(.bds-lab) #lang {
+    display: block;
+    min-height: 44px;
+}
+html.bds-lab #style,
+html.bds-lab label[for="style"] {
+    display: revert !important;
+}
+
+/* BDS: final presentation refinement */
+
+/* 1. Public theme continuity */
+
+html:not(.bds-lab):has(#site[data-style="10"]) {
+  --shell-paper:#F2F5F6;
+  --shell-ink:#192D35;
+  --shell-line:#CAD8DC;
+  --shell-accent:#236A7B;
+  color-scheme:light;
+  background:var(--shell-paper);
+}
+
+html:not(.bds-lab):has(#site[data-style="10"][data-mode="dark"]) {
+  --shell-paper:#101D24;
+  --shell-ink:#E4EDF0;
+  --shell-line:#344B55;
+  --shell-accent:#82BDCE;
+  color-scheme:dark;
+}
+
+html:not(.bds-lab):has(#site[data-style="10"]) body,
+html:not(.bds-lab):has(#site[data-style="10"]) #tools {
+  background:var(--shell-paper);
+  color:var(--shell-ink);
+}
+
+html:not(.bds-lab):has(#site[data-style="10"]) #tools {
+  border-color:var(--shell-line);
+  padding:4px 18px;
+}
+
+html:not(.bds-lab):has(#site[data-style="10"]) #lang {
+  background:var(--shell-paper);
+  color:var(--shell-ink);
+  border-color:var(--shell-accent);
+}
+
+html:not(.bds-lab):has(#site[data-style="10"]) #lang:focus-visible {
+  outline:2px solid var(--shell-accent);
+  outline-offset:3px;
+}
+
+html:not(.bds-lab):has(#site[data-style="10"]) #stage {
+  margin:0 auto;
+  width:100%;
+  box-shadow:none;
+}
+
+/* 2. Compact technical illustrations */
+
+#site[data-style="10"] .engineering-flow {
+  gap:10px;
+}
+
+#site[data-style="10"] .engineering-step {
+  padding:10px;
+  gap:8px;
+  grid-template-columns:24px minmax(0,1fr);
+}
+
+#site[data-style="10"] .engineering-step:not(:last-child)::after {
+  height:11px;
+  left:21px;
+}
+
+#site[data-style="10"] figure figcaption {
+  margin-bottom:8px;
+}
+
+#site[data-style="10"] .engineering-caption,
+#site[data-style="10"] .ktr-caption {
+  margin-top:8px;
+}
+
+#site[data-style="10"] .knowtrai-architecture,
+#site[data-style="10"] .boip-intelligence,
+#site[data-style="10"] .eqaf-framework {
+  padding:12px;
+  gap:8px;
+}
+
+#site[data-style="10"] .ktr-layer,
+#site[data-style="10"] .boip-stage,
+#site[data-style="10"] .eqaf-stage {
+  padding:8px;
+}
+
+#site[data-style="10"] .ktr-connector,
+#site[data-style="10"] .eqaf-connector {
+  height:8px;
+}
+
+#site[data-style="10"] .ktr-contract {
+  margin:6px 0;
+  padding:8px;
+}
+
+#site[data-style="10"] .boip-stage-label,
+#site[data-style="10"] .eqaf-label {
+  margin-bottom:4px;
+}
+
+#site[data-style="10"] .boip-status,
+#site[data-style="10"] .eqaf-status {
+  margin-top:5px;
+}
+
+#site[data-style="10"] .boip-capabilities {
+  margin:6px 0;
+  gap:4px;
+}
+
+#site[data-style="10"] .boip-capabilities li {
+  padding:5px;
+}
+
+#site[data-style="10"] .eqaf-symbol {
+  width:20px;
+  height:20px;
+  margin-bottom:5px;
+}
+
+/* 3. Mobile vertical rhythm */
+
+@container(max-width:650px) {
+
+  #site[data-style="10"] header,
+  #site[data-style="10"] main,
+  #site[data-style="10"] footer {
+    padding-inline:16px;
+  }
+
+  #site[data-style="10"] header {
+    gap:8px;
+    padding-block:12px;
+  }
+
+  #site[data-style="10"] .hero {
+    padding-block:20px 24px;
+    gap:14px;
+  }
+
+  #site[data-style="10"] h1 {
+    margin-block:12px;
+  }
+
+  #site[data-style="10"] .cta {
+    margin-top:12px;
+  }
+
+  #site[data-style="10"] section {
+    padding-block:24px;
+  }
+
+  #site[data-style="10"] h2 {
+    margin-bottom:14px;
+  }
+
+  #site[data-style="10"] .projects {
+    gap:12px;
+  }
+
+  #site[data-style="10"] .project,
+  #site[data-style="10"] .project:first-child {
+    padding-block:12px;
+    gap:8px;
+  }
+
+  #site[data-style="10"] .engineering-approach {
+    padding:0;
+  }
+
+  #site[data-style="10"] .engineering-flow {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:6px;
+  }
+
+  #site[data-style="10"] .engineering-step {
+    grid-template-columns:1fr;
+    gap:3px;
+    padding:8px;
+    overflow-wrap:anywhere;
+  }
+
+  #site[data-style="10"] .engineering-step::after {
+    display:none;
+  }
+
+  #site[data-style="10"] .ktr-storage,
+  #site[data-style="10"] .boip-capabilities,
+  #site[data-style="10"] .boip-roadmap,
+  #site[data-style="10"] .eqaf-domains {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:6px;
+  }
+
+  #site[data-style="10"] .job {
+    padding-block:10px;
+    gap:3px;
+  }
+
+  #site[data-style="10"] footer {
+    gap:10px;
+  }
+}
+
+@container(max-width:340px) {
+
+  #site[data-style="10"] .ktr-storage,
+  #site[data-style="10"] .boip-roadmap {
+    grid-template-columns:1fr;
+  }
+}
+
+</style>
+<div id="tools"><strong>Portfolio / Design lab</strong><select id="style" aria-label="Diseño"></select><select id="lang" aria-label="Language / Idioma">
 <option value="system">Auto</option>
 <option value="en">English</option>
 <option value="es">Español</option>
 </select><button data-size="100%">Escritorio</button><button data-size="768px">Tablet</button><button data-size="390px">Móvil</button><button id="favorite">☆ Favorito</button><span id="saved" aria-live="polite"></span></div><div id="stage"><div id="site"></div></div><script>
+if(new URLSearchParams(location.search).get("lab")==="1")document.documentElement.classList.add("bds-lab");
+
 const themes=[['Editorial / Académico','#f3f0e6','#20251f','#344b3d','#b8b9ad','#e4e1d5','Georgia,serif','Georgia,serif','Understanding problems. Building systems.','Comprender problemas. Construir sistemas.'],['Técnico / Terminal','#101817','#e2e9e3','#8ee5a0','#394a40','#182620','monospace','monospace','Engineering in practice.','Ingeniería en práctica.'],['Data & Insights','#f8faf8','#142c25','#087c64','#c9d9d2','#e0f1eb','Arial,sans-serif','Arial,sans-serif','Engineering with data.','Ingeniería con datos.'],['Blueprint / Arquitectura','#092e50','#f2f6fa','#a9d7ff','#527b9a','#123e63','Arial,sans-serif','Georgia,serif','Designing reliable systems.','Diseñar sistemas confiables.'],['Revista / Magazine','#f8f4ed','#25201b','#a34b30','#c9bcb0','#e7dbca','Georgia,serif','Georgia,serif','Technology for business impact.','Tecnología con impacto empresarial.'],['Minimal / Profesional','#fff','#181a1d','#475e70','#d6dce0','#e9eef0','Arial,sans-serif','Arial,sans-serif','Edison R. Barreiro','Edison R. Barreiro'],['Laboratorio / Experimentos','#101b20','#e9f0ef','#7fc9c7','#40575d','#1b3037','Arial,sans-serif','Arial,sans-serif','The Engineering Lab.','El laboratorio de ingeniería.'],['Trayectoria / Timeline','#f5f2ec','#272723','#416b48','#c9c7bb','#e5e2d9','Arial,sans-serif','Georgia,serif','A journey in technology.','Una trayectoria en tecnología.'],['Geográfico / Personal','#f5eee4','#263c4d','#975832','#c9b6a4','#e5d3bd','Arial,sans-serif','Georgia,serif','Engineering from Ecuador.','Ingeniería desde Ecuador.'],['Híbrido / Interactivo','#121421','#f0effa','#b6a5ff','#45445d','#20243a','Arial,sans-serif','Arial,sans-serif','Software, data & AI in practice.','Software, datos e IA en práctica.']];
 
 const visualPalettes = [
@@ -638,30 +987,6 @@ function saveVisual() {
   } catch {}
 }
 
-function loadVisualFonts(font) {
-  const families = [...new Set([
-    font.heading,font.body,font.meta
-  ])];
-
-  const query = families.map(name =>
-    'family=' + encodeURIComponent(name).replace(/%20/g,'+') +
-    (name === 'IBM Plex Sans' ? ':wght@400;500;600;700' : ':wght@400')
-  ).join('&');
-
-  let link = document.getElementById('bds-fonts');
-
-  if(!link) {
-    link = document.createElement('link');
-    link.id = 'bds-fonts';
-    link.rel = 'stylesheet';
-    document.head.appendChild(link);
-  }
-
-  const url = 'https://fonts.googleapis.com/css2?' +
-    query + '&display=swap';
-
-  if(link.href !== url) link.href = url;
-}
 
 function applyVisual() {
   if(idx !== 9) return;
@@ -685,7 +1010,6 @@ function applyVisual() {
   site.style.setProperty('--meta-font',
     '"' + font.meta + '",monospace');
 
-  loadVisualFonts(font);
 
 }
 
@@ -765,7 +1089,8 @@ function updateActiveSection() {
   let active = null;
 
   for(const id of sections) {
-    if($(id).getBoundingClientRect().top <= offset + 24) {
+    const section = $(id);
+    if(section && section.getBoundingClientRect().top <= offset + 24) {
       active = id;
     }
   }
@@ -1133,7 +1458,7 @@ function eqafFramework() {
 
 function render(){captureInteractionState();
 let t=themes[idx],s=$('site');s.removeAttribute('data-motion-ready');
-s.dataset.style=idx+1;s.style.cssText=`--paper:${t[1]};--ink:${t[2]};--accent:${t[3]};--line:${t[4]};--panel:${t[5]};--body:${t[6]};--heading:${t[7]}`;document.documentElement.lang=en?'en':'es';let projects=[['KnowtrAI',tr('Deployed · Under improvement','Desplegado · En mejora'),tr('Software architecture, deployment and operational reliability.','Arquitectura de software, despliegue y confiabilidad operativa.'),tr('A deployed project with known limitations. Public technical evidence will be added after review.','Proyecto desplegado con limitaciones conocidas. La evidencia pública se añadirá tras revisión.')],['BOIP',tr('In development','En desarrollo'),tr('Business opportunity intelligence through data engineering and applied AI.','Inteligencia de oportunidades empresariales mediante ingeniería de datos e IA aplicada.'),tr('Data foundation and governance work; RAG, agents and evaluation are planned capabilities.','Trabajo de base de datos y gobernanza; RAG, agentes y evaluación son capacidades previstas.')],['EQAF',tr('Planned','Planificado'),tr('Enterprise quality assurance and AI evaluation framework.','Framework de aseguramiento de calidad empresarial y evaluación de IA.'),tr('Proposed scope: automated API tests, security, performance and AI evaluation.','Alcance propuesto: pruebas automatizadas de API, seguridad, rendimiento y evaluación de IA.')]];s.innerHTML=`<header><a class="brand" href="#home">E. R. Barreiro${idx===1?'_':''}</a><nav><a href="#work">${tr('Work','Proyectos')}</a><a href="#experience">${tr('Experience','Experiencia')}</a><a href="#lab">Lab</a><a href="#contact">${tr('Contact','Contacto')}</a></nav>${visualControls()}</header><main id="home"><div class="hero"><div><div class="eyebrow">Guayaquil, Ecuador / ${tr('Software · Data · AI · Quality','Software · Datos · IA · Calidad')}</div><h1>${t[en?8:9]}</h1><p>${tr('I’m Edison Raúl Barreiro Zambrano. I work across software engineering, data and applied AI to solve business problems.','Soy Edison Raúl Barreiro Zambrano. Trabajo en ingeniería de software, datos e IA aplicada para resolver problemas empresariales.')}</p><a class="cta" href="#work">${tr('Explore selected work','Explorar proyectos')} ↗</a></div>${idx===9?engineeringApproach():art(idx)}</div><section id="work"><h2>01 / ${tr('Selected work','Proyectos seleccionados')}</h2><div class="projects">${projects.map((p,i)=>`<article class="project">${idx===9&&i===0?knowtraiArchitecture():idx===9&&i===1?boipIntelligence():idx===9&&i===2?eqafFramework():art((idx+i+2)%10)}<div><div class="meta">${p[1]}</div><h3>${p[0]}</h3><p>${p[2]}</p></div><button aria-expanded="false" onclick="let d=this.nextElementSibling;d.hidden=!d.hidden;this.setAttribute('aria-expanded',!d.hidden)">${tr('Details','Detalles')} ↗</button><div class="detail" hidden><p>${p[3]}</p><p class="meta">${tr('Private source code · Public case study pending','Código privado · Caso de estudio público pendiente')}</p></div></article>`).join('')}</div></section><section id="experience"><h2>02 / ${tr('Professional practice','Trayectoria profesional')}</h2><div class="experience">${[['2026 — '+tr('Now','Actualidad'),'Attribyte',tr('Software & AI','Software e IA')],['2025 — '+tr('Now','Actualidad'),'OSDental',tr('Software engineering','Ingeniería de software')],['2024 — 2025','Lanec',tr('Enterprise systems','Sistemas empresariales')],['2023 — 2024','Banco Guayaquil',tr('Data & automation','Datos y automatización')]].map(j=>`<div class="job"><div class="meta">${j[0]}</div><h3>${j[1]}</h3><p>${j[2]}</p></div>`).join('')}</div></section><section id="lab"><h2>03 / ${tr('Field notes & experiments','Notas y experimentos')}</h2><div class="notes">${[tr('RAG evaluation','Evaluación RAG'),tr('SQL performance','Rendimiento SQL'),tr('Reliable AI agents','Agentes de IA confiables'),tr('Quality engineering','Ingeniería de calidad')].map(n=>`<div class="note">${n} <span class="meta"> / ${tr('Planned','Previsto')}</span></div>`).join('')}</div></section></main><footer id="contact"><strong>Edison R. Barreiro</strong><a href="https://github.com/raulbarreiroz" target="_blank" rel="noopener">GitHub ↗</a><span>${tr('Design prototype · Not published','Prototipo de diseño · No publicado')}</span></footer>`;bindVisualControls();bindMicrointeractions();$('favorite').textContent=(fav.includes(idx)?'★ ':'☆ ')+tr('Favorite','Favorito');
+s.dataset.style=idx+1;s.style.cssText=`--paper:${t[1]};--ink:${t[2]};--accent:${t[3]};--line:${t[4]};--panel:${t[5]};--body:${t[6]};--heading:${t[7]}`;document.documentElement.lang=en?'en':'es';let projects=[['KnowtrAI',tr('Deployed · Under improvement','Desplegado · En mejora'),tr('Software architecture, deployment and operational reliability.','Arquitectura de software, despliegue y confiabilidad operativa.'),tr('A deployed project with known limitations. Public technical evidence will be added after review.','Proyecto desplegado con limitaciones conocidas. La evidencia pública se añadirá tras revisión.')],['BOIP',tr('In development','En desarrollo'),tr('Business opportunity intelligence through data engineering and applied AI.','Inteligencia de oportunidades empresariales mediante ingeniería de datos e IA aplicada.'),tr('Data foundation and governance work; RAG, agents and evaluation are planned capabilities.','Trabajo de base de datos y gobernanza; RAG, agentes y evaluación son capacidades previstas.')],['EQAF',tr('Planned','Planificado'),tr('Enterprise quality assurance and AI evaluation framework.','Framework de aseguramiento de calidad empresarial y evaluación de IA.'),tr('Proposed scope: automated API tests, security, performance and AI evaluation.','Alcance propuesto: pruebas automatizadas de API, seguridad, rendimiento y evaluación de IA.')]];s.innerHTML=`<header><a class="brand" href="#home">E. R. Barreiro${idx===1?'_':''}</a><nav><a href="#work">${tr('Work','Proyectos')}</a><a href="#experience">${tr('Experience','Experiencia')}</a>${idx===9?'':'<a href="#lab">Lab</a>'}<a href="#contact">${tr('Contact','Contacto')}</a></nav>${visualControls()}</header><main id="home"><div class="hero"><div><div class="eyebrow">Guayaquil, Ecuador / ${tr('Software · Data · AI · Quality','Software · Datos · IA · Calidad')}</div><h1>${t[en?8:9]}</h1><p>${tr('I’m Edison Raúl Barreiro Zambrano. I work across software engineering, data and applied AI to solve business problems.','Soy Edison Raúl Barreiro Zambrano. Trabajo en ingeniería de software, datos e IA aplicada para resolver problemas empresariales.')}</p><a class="cta" href="#work">${tr('Explore selected work','Explorar proyectos')} ↗</a></div>${idx===9?engineeringApproach():art(idx)}</div><section id="work"><h2>01 / ${tr('Selected work','Proyectos seleccionados')}</h2><div class="projects">${projects.map((p,i)=>`<article class="project">${idx===9?`<div><div class="meta">${p[1]}</div><h3>${p[0]}</h3><p>${p[2]}</p></div>${idx===9&&i===0?knowtraiArchitecture():idx===9&&i===1?boipIntelligence():idx===9&&i===2?eqafFramework():art((idx+i+2)%10)}`:`${idx===9&&i===0?knowtraiArchitecture():idx===9&&i===1?boipIntelligence():idx===9&&i===2?eqafFramework():art((idx+i+2)%10)}<div><div class="meta">${p[1]}</div><h3>${p[0]}</h3><p>${p[2]}</p></div>`}<button aria-expanded="false" onclick="let d=this.nextElementSibling;d.hidden=!d.hidden;this.setAttribute('aria-expanded',!d.hidden)">${tr('Details','Detalles')} ↗</button><div class="detail" hidden><p>${p[3]}</p><p class="meta">${[tr('Private repository · Technical evidence pending','Repositorio privado · Evidencia técnica pendiente'),tr('Technical case study pending','Caso de estudio técnico pendiente'),tr('Planned initiative','Iniciativa planificada')][i]}</p></div></article>`).join('')}</div></section><section id="experience"><h2>02 / ${tr('Professional practice','Trayectoria profesional')}</h2><div class="experience">${[['2026 — '+tr('Now','Actualidad'),'Attribyte',tr('Software & AI','Software e IA')],['2025 — '+tr('Now','Actualidad'),'OSDental',tr('Software engineering','Ingeniería de software')],['2024 — 2025','Lanec',tr('Enterprise systems','Sistemas empresariales')],['2023 — 2024','Banco Guayaquil',tr('Data & automation','Datos y automatización')],...(idx===9?[['2023 — 2024','APUC-G',tr('ERP software development','Desarrollo de software ERP')],['2022 — 2023','Lanec',tr('Business intelligence & data','Inteligencia empresarial y datos')],['2021 — 2022','BlackBox',tr('Software & process automation','Software y automatización de procesos')],['2021','AMBRANCH',tr('Web development internship','Prácticas de desarrollo web')]]:[])].map(j=>`<div class="job"><div class="meta">${j[0]}</div><h3>${j[1]}</h3><p>${j[2]}</p></div>`).join('')}</div></section>${idx===9?'':`<section id="lab"><h2>03 / ${tr('Field notes & experiments','Notas y experimentos')}</h2><div class="notes">${[tr('RAG evaluation','Evaluación RAG'),tr('SQL performance','Rendimiento SQL'),tr('Reliable AI agents','Agentes de IA confiables'),tr('Quality engineering','Ingeniería de calidad')].map(n=>`<div class="note">${n} <span class="meta"> / ${tr('Planned','Previsto')}</span></div>`).join('')}</div></section>`}</main><footer id="contact"><strong>Edison R. Barreiro</strong>${idx===9?`<span>${tr('Software engineering · Data · Applied AI','Ingeniería de software · Datos · IA aplicada')}</span>`:''}<a href="https://github.com/raulbarreiroz" target="_blank" rel="noopener">GitHub ↗</a><span>${tr('Professional portfolio','Portafolio profesional')}</span></footer>`;bindVisualControls();bindMicrointeractions();$('favorite').textContent=(fav.includes(idx)?'★ ':'☆ ')+tr('Favorite','Favorito');
 $('saved').textContent=tr('Favorites: ','Favoritos: ')+fav.map(i=>i+1).join(', ');
 $('style').setAttribute('aria-label',tr('Design','Diseño'));
 document.querySelector('[data-size="100%"]').textContent=tr('Desktop','Escritorio');
