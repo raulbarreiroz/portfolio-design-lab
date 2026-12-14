@@ -135,3 +135,22 @@ Limitations:
 - KnowtrAI acceptance matrix: 16/16 passed.
 - No new production dependencies.
 - Manual visual and accessibility acceptance pending.
+
+## Design 10 — BOIP intelligence
+
+- Owner selected alternative C: integrated platform.
+- Replaced the generic BOIP illustration with semantic HTML.
+- Governance and initial discovery phases represented separately.
+- Data Foundation explicitly identified as in development.
+- Synthetic acquisition, profiling, integrity and traceability
+  represented as documented engineering capabilities.
+- Analytics and applied AI explicitly identified as roadmap.
+- No claim of completed real-source ingestion or commercial validation.
+- Source basis: BOIP roadmap, local CSV profiling and synthetic
+  acquisition documentation.
+- No private data, infrastructure details or source records disclosed.
+- Hero, KnowtrAI, EQAF and designs 1–9 preserved.
+- Composition and microinteraction regression validators passed.
+- BOIP acceptance matrix: 16/16 passed.
+- No new production dependencies.
+- Manual visual and accessibility acceptance pending.
